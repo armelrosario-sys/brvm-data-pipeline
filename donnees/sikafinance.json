@@ -1,6 +1,6 @@
 {
- "releve_le": "2026-12-09",
- "releve_perf": "2026-12-09",
+ "releve_le": "2026-12-10",
+ "releve_perf": "2026-12-10",
  "releve_fondamentaux": "2026-12-04",
  "dernier_volet": "perf",
  "exercice": "2025",
@@ -10,12 +10,12 @@
   "SDSC": {
    "symbole": "SDSC",
    "perf": {
-    "v1s": -1.58,
-    "v1m": -15.02,
-    "ytd": 64.36,
-    "v1an": 80.43,
-    "v3a": 66.0,
-    "v5a": 5.96
+    "v1s": -2.4,
+    "v1m": -10.62,
+    "ytd": 61.06,
+    "v1an": 65.42,
+    "v3a": 62.67,
+    "v5a": 11.93
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SDSC.ci",
@@ -29,18 +29,18 @@
     "croissance_rn": -96.27,
     "bnpa": 14.42
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BOAB": {
    "symbole": "BOAB",
    "perf": {
-    "v1s": 1.13,
-    "v1m": -9.63,
-    "ytd": 45.21,
-    "v1an": 41.7,
-    "v3a": 165.47,
-    "v5a": 208.35
+    "v1s": 0.36,
+    "v1m": -11.49,
+    "ytd": 41.62,
+    "v1an": 38.78,
+    "v3a": 158.91,
+    "v5a": 201.82
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_BOAB.bj",
@@ -54,18 +54,18 @@
     "croissance_rn": 2.34,
     "bnpa": 495.73
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BOABF": {
    "symbole": "BOABF",
    "perf": {
-    "v1s": 2.01,
-    "v1m": -4.52,
-    "ytd": 102.67,
-    "v1an": 90.0,
-    "v3a": 120.29,
-    "v5a": 145.16
+    "v1s": 3.88,
+    "v1m": -0.13,
+    "ytd": 110.4,
+    "v1an": 97.5,
+    "v3a": 128.7,
+    "v5a": 154.52
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_BOABF.bf",
@@ -79,18 +79,18 @@
     "croissance_rn": -14.13,
     "bnpa": 437.55
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BOAC": {
    "symbole": "BOAC",
    "perf": {
-    "v1s": 4.66,
-    "v1m": -1.67,
-    "ytd": 64.28,
-    "v1an": 65.2,
-    "v3a": 237.48,
-    "v5a": 337.66
+    "v1s": 2.24,
+    "v1m": -2.67,
+    "ytd": 62.26,
+    "v1an": 64.08,
+    "v3a": 233.33,
+    "v5a": 339.21
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_BOAC.ci",
@@ -104,18 +104,18 @@
     "croissance_rn": 10.91,
     "bnpa": 888.5
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BOAM": {
    "symbole": "BOAM",
    "perf": {
-    "v1s": null,
-    "v1m": -6.62,
-    "ytd": 37.5,
-    "v1an": 34.47,
-    "v3a": 440.98,
-    "v5a": 418.87
+    "v1s": 2.52,
+    "v1m": null,
+    "ytd": 42.38,
+    "v1an": 38.9,
+    "v3a": 460.16,
+    "v5a": 440.66
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_BOAM.ml",
@@ -129,18 +129,18 @@
     "croissance_rn": 21.46,
     "bnpa": 403.69
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BOAN": {
    "symbole": "BOAN",
    "perf": {
-    "v1s": -0.89,
-    "v1m": -10.8,
-    "ytd": 70.88,
-    "v1an": 78.4,
-    "v3a": 28.46,
-    "v5a": 38.56
+    "v1s": 1.01,
+    "v1m": -10.1,
+    "ytd": 72.22,
+    "v1an": 80.89,
+    "v3a": 29.47,
+    "v5a": 40.33
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_BOAN.ne",
@@ -154,14 +154,14 @@
     "croissance_rn": -91.82,
     "bnpa": 19.68
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BOAS": {
    "symbole": "BOAS",
    "perf": {
-    "v1s": 3.87,
-    "v1m": -5.27,
+    "v1s": 2.13,
+    "v1m": -4.47,
     "ytd": 50.95,
     "v1an": 44.34,
     "v3a": 244.41,
@@ -179,16 +179,16 @@
     "croissance_rn": 9.61,
     "bnpa": 608.47
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BICB": {
    "symbole": "BICB",
    "perf": {
-    "v1s": -5.1,
-    "v1m": -11.48,
-    "ytd": 44.12,
-    "v1an": 43.4,
+    "v1s": -5.2,
+    "v1m": -9.77,
+    "ytd": 44.72,
+    "v1an": 46.79,
     "v3a": null,
     "v5a": null
    },
@@ -204,16 +204,16 @@
     "croissance_rn": -20.3,
     "bnpa": 418.66
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BNBC": {
    "symbole": "BNBC",
    "perf": {
-    "v1s": 3.62,
-    "v1m": -1.85,
+    "v1s": -1.85,
+    "v1m": 3.62,
     "ytd": 31.91,
-    "v1an": 32.38,
+    "v1an": 25.68,
     "v3a": 77.14,
     "v5a": -19.13
    },
@@ -229,18 +229,18 @@
     "croissance_rn": 205.18,
     "bnpa": 3.37
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "BICC": {
    "symbole": "BICC",
    "perf": {
-    "v1s": 0.02,
-    "v1m": -10.92,
-    "ytd": 46.59,
-    "v1an": 42.88,
-    "v3a": 308.38,
-    "v5a": 375.08
+    "v1s": -5.57,
+    "v1m": -12.16,
+    "ytd": 48.62,
+    "v1an": 47.45,
+    "v3a": 314.04,
+    "v5a": 381.67
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_BICC.ci",
@@ -254,18 +254,18 @@
     "croissance_rn": 39.25,
     "bnpa": 2191.0
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "CFAC": {
    "symbole": "CFAC",
    "perf": {
-    "v1s": 12.72,
-    "v1m": 2.39,
-    "ytd": -10.14,
-    "v1an": -24.41,
-    "v3a": 52.07,
-    "v5a": -3.02
+    "v1s": 5.75,
+    "v1m": -7.72,
+    "ytd": -16.43,
+    "v1an": -28.44,
+    "v3a": 41.42,
+    "v5a": -9.81
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_CFAC.ci",
@@ -279,18 +279,18 @@
     "croissance_rn": 79.32,
     "bnpa": 46.4
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "CIEC": {
    "symbole": "CIEC",
    "perf": {
-    "v1s": 5.35,
-    "v1m": -12.88,
-    "ytd": 91.95,
-    "v1an": 81.2,
-    "v3a": 138.42,
-    "v5a": 142.9
+    "v1s": 5.75,
+    "v1m": -7.07,
+    "ytd": 94.92,
+    "v1an": 84.0,
+    "v3a": 142.11,
+    "v5a": 146.65
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_CIEC.ci",
@@ -304,18 +304,18 @@
     "croissance_rn": 29.96,
     "bnpa": 234.41
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "CBIBF": {
    "symbole": "CBIBF",
    "perf": {
-    "v1s": 8.17,
-    "v1m": -7.9,
-    "ytd": 178.29,
-    "v1an": 178.04,
-    "v3a": 240.91,
-    "v5a": 232.96
+    "v1s": -2.73,
+    "v1m": -9.94,
+    "ytd": 169.02,
+    "v1an": 176.19,
+    "v3a": 229.55,
+    "v5a": 221.86
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_CBIBF.bf",
@@ -329,7 +329,7 @@
     "croissance_rn": 36.63,
     "bnpa": 2046.73
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SEMC": {
@@ -354,16 +354,16 @@
     "croissance_rn": -95.56,
     "bnpa": 1.79
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "ECOC": {
    "symbole": "ECOC",
    "perf": {
     "v1s": null,
-    "v1m": -14.62,
+    "v1m": -11.67,
     "ytd": -14.38,
-    "v1an": -16.97,
+    "v1an": -17.45,
     "v3a": 95.85,
     "v5a": 176.49
    },
@@ -379,18 +379,18 @@
     "croissance_rn": 10.45,
     "bnpa": 1153.16
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SIVC": {
    "symbole": "SIVC",
    "perf": {
-    "v1s": 18.37,
-    "v1m": -14.2,
-    "ytd": -8.23,
-    "v1an": 66.67,
-    "v3a": 93.33,
-    "v5a": 143.7
+    "v1s": 14.07,
+    "v1m": -16.67,
+    "ytd": -5.06,
+    "v1an": 60.43,
+    "v3a": 100.0,
+    "v5a": 154.24
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SIVC.ci",
@@ -404,16 +404,16 @@
     "croissance_rn": -52.44,
     "bnpa": 20.53
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "ETIT": {
    "symbole": "ETIT",
    "perf": {
     "v1s": null,
-    "v1m": -16.67,
+    "v1m": -15.25,
     "ytd": 117.39,
-    "v1an": 127.27,
+    "v1an": 138.1,
     "v3a": 177.78,
     "v5a": 284.62
    },
@@ -429,18 +429,18 @@
     "croissance_rn": 15.29,
     "bnpa": 10.0
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "FTSC": {
    "symbole": "FTSC",
    "perf": {
-    "v1s": 13.33,
-    "v1m": -10.79,
-    "ytd": -31.08,
-    "v1an": -32.0,
-    "v3a": -17.07,
-    "v5a": -4.67
+    "v1s": 9.79,
+    "v1m": -7.37,
+    "ytd": -29.28,
+    "v1an": -31.74,
+    "v3a": -14.91,
+    "v5a": -7.65
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_FTSC.ci",
@@ -454,16 +454,16 @@
     "croissance_rn": -97.49,
     "bnpa": 33.04
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "LNBB": {
    "symbole": "LNBB",
    "perf": {
-    "v1s": -1.43,
-    "v1m": -3.56,
-    "ytd": -11.64,
-    "v1an": 2.57,
+    "v1s": 3.28,
+    "v1m": -4.07,
+    "ytd": -12.11,
+    "v1an": -2.71,
     "v3a": null,
     "v5a": null
    },
@@ -479,18 +479,18 @@
     "croissance_rn": -35.59,
     "bnpa": 231.11
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "NEIC": {
    "symbole": "NEIC",
    "perf": {
-    "v1s": null,
-    "v1m": -13.51,
+    "v1s": -5.88,
+    "v1m": -19.19,
     "ytd": 33.33,
-    "v1an": 74.86,
+    "v1an": 70.21,
     "v3a": 131.88,
-    "v5a": 183.19
+    "v5a": 199.07
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_NEIC.ci",
@@ -504,18 +504,18 @@
     "croissance_rn": null,
     "bnpa": 159.54
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "NTLC": {
    "symbole": "NTLC",
    "perf": {
-    "v1s": -3.96,
-    "v1m": -8.71,
-    "ytd": 12.72,
-    "v1an": 5.31,
-    "v3a": 55.2,
-    "v5a": 157.34
+    "v1s": -0.78,
+    "v1m": -3.42,
+    "ytd": 19.25,
+    "v1an": 11.4,
+    "v3a": 64.19,
+    "v5a": 171.95
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_NTLC.ci",
@@ -529,18 +529,18 @@
     "croissance_rn": 1.53,
     "bnpa": 834.91
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "NSBC": {
    "symbole": "NSBC",
    "perf": {
-    "v1s": 6.55,
-    "v1m": -2.91,
-    "ytd": 48.49,
-    "v1an": 43.06,
-    "v3a": 188.05,
-    "v5a": 171.92
+    "v1s": 1.21,
+    "v1m": -3.94,
+    "ytd": 45.87,
+    "v1an": 40.29,
+    "v3a": 182.97,
+    "v5a": 158.84
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_NSBC.ci",
@@ -554,18 +554,18 @@
     "croissance_rn": 6.82,
     "bnpa": 1646.0
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "ONTBF": {
    "symbole": "ONTBF",
    "perf": {
-    "v1s": 2.49,
-    "v1m": -4.95,
-    "ytd": 15.9,
-    "v1an": 15.2,
-    "v3a": 25.49,
-    "v5a": -26.15
+    "v1s": 1.95,
+    "v1m": -3.85,
+    "ytd": 15.69,
+    "v1an": 15.0,
+    "v3a": 25.27,
+    "v5a": -26.28
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_ONTBF.bf",
@@ -579,18 +579,18 @@
     "croissance_rn": -26.01,
     "bnpa": 233.63
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "ORGT": {
    "symbole": "ORGT",
    "perf": {
-    "v1s": 12.32,
+    "v1s": 12.1,
     "v1m": 4.91,
     "ytd": 15.83,
-    "v1an": 8.81,
+    "v1an": 7.75,
     "v3a": 3.93,
-    "v5a": -35.35
+    "v5a": -31.36
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_ORGT.tg",
@@ -604,17 +604,17 @@
     "croissance_rn": null,
     "bnpa": 311.79
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "ORAC": {
    "symbole": "ORAC",
    "perf": {
-    "v1s": 3.7,
-    "v1m": -6.67,
-    "ytd": 37.54,
-    "v1an": 28.1,
-    "v3a": 86.67,
+    "v1s": 5.6,
+    "v1m": -4.76,
+    "ytd": 40.35,
+    "v1an": 30.29,
+    "v3a": 90.48,
     "v5a": null
    },
    "sources": [
@@ -629,18 +629,18 @@
     "croissance_rn": 6.07,
     "bnpa": 1114.0
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "PALC": {
    "symbole": "PALC",
    "perf": {
-    "v1s": 1.36,
-    "v1m": -6.88,
-    "ytd": -8.02,
-    "v1an": -8.02,
-    "v3a": 9.64,
-    "v5a": 11.36
+    "v1s": 3.02,
+    "v1m": -1.32,
+    "ytd": -7.41,
+    "v1an": -6.13,
+    "v3a": 10.38,
+    "v5a": 12.11
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_PALC.ci",
@@ -654,18 +654,18 @@
     "croissance_rn": -2.23,
     "bnpa": 1003.0
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SAFC": {
    "symbole": "SAFC",
    "perf": {
-    "v1s": -9.73,
-    "v1m": -14.67,
+    "v1s": -11.85,
+    "v1m": -13.75,
     "ytd": 35.55,
-    "v1an": 28.0,
+    "v1an": 29.67,
     "v3a": 231.85,
-    "v5a": 646.67
+    "v5a": 707.21
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SAFC.ci",
@@ -679,18 +679,18 @@
     "croissance_rn": null,
     "bnpa": 59.06
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SPHC": {
    "symbole": "SPHC",
    "perf": {
-    "v1s": -0.07,
-    "v1m": -5.0,
-    "ytd": -3.8,
-    "v1an": -2.63,
-    "v3a": 308.6,
-    "v5a": 49.02
+    "v1s": null,
+    "v1m": -4.38,
+    "ytd": -3.16,
+    "v1an": -2.3,
+    "v3a": 311.29,
+    "v5a": 50.0
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SPHC.ci",
@@ -704,18 +704,18 @@
     "croissance_rn": 32.9,
     "bnpa": 977.07
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "ABJC": {
    "symbole": "ABJC",
    "perf": {
-    "v1s": null,
+    "v1s": 1.57,
     "v1m": -23.82,
     "ytd": -10.69,
-    "v1an": 3.6,
+    "v1an": 4.44,
     "v3a": 100.0,
-    "v5a": 29.82
+    "v5a": 32.48
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_ABJC.ci",
@@ -729,18 +729,18 @@
     "croissance_rn": -11.08,
     "bnpa": 123.78
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "STAC": {
    "symbole": "STAC",
    "perf": {
-    "v1s": -7.92,
-    "v1m": 10.26,
+    "v1s": -0.69,
+    "v1m": 7.77,
     "ytd": 62.26,
     "v1an": 85.34,
     "v3a": 138.89,
-    "v5a": 204.96
+    "v5a": 192.52
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_STAC.ci",
@@ -754,18 +754,18 @@
     "croissance_rn": null,
     "bnpa": null
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SGBC": {
    "symbole": "SGBC",
    "perf": {
-    "v1s": 1.0,
-    "v1m": -5.38,
+    "v1s": 2.06,
+    "v1m": -4.18,
     "ytd": 25.0,
     "v1an": 26.72,
     "v3a": 129.26,
-    "v5a": 239.73
+    "v5a": 242.84
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SGBC.ci",
@@ -779,18 +779,18 @@
     "croissance_rn": 0.12,
     "bnpa": 3257.73
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "CABC": {
    "symbole": "CABC",
    "perf": {
-    "v1s": -10.61,
-    "v1m": -13.98,
-    "ytd": 1.69,
-    "v1an": 10.09,
-    "v3a": 135.29,
-    "v5a": 103.39
+    "v1s": -6.89,
+    "v1m": -7.41,
+    "ytd": 5.93,
+    "v1an": 13.64,
+    "v3a": 145.1,
+    "v5a": 111.86
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_CABC.ci",
@@ -804,7 +804,7 @@
     "croissance_rn": 39.16,
     "bnpa": 287.91
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SICC": {
@@ -829,18 +829,18 @@
     "croissance_rn": null,
     "bnpa": null
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "STBC": {
    "symbole": "STBC",
    "perf": {
-    "v1s": -3.44,
-    "v1m": -2.05,
-    "ytd": 4.95,
-    "v1an": 6.49,
-    "v3a": 240.61,
-    "v5a": 257.93
+    "v1s": -4.26,
+    "v1m": -5.17,
+    "ytd": 1.64,
+    "v1an": 3.66,
+    "v3a": 229.86,
+    "v5a": 249.65
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_STBC.ci",
@@ -854,18 +854,18 @@
     "croissance_rn": -17.45,
     "bnpa": 2030.83
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SMBC": {
    "symbole": "SMBC",
    "perf": {
-    "v1s": -1.03,
-    "v1m": -3.27,
-    "ytd": 82.32,
-    "v1an": 77.19,
-    "v3a": 75.48,
-    "v5a": 152.85
+    "v1s": 4.71,
+    "v1m": -0.81,
+    "ytd": 87.37,
+    "v1an": 81.91,
+    "v3a": 80.34,
+    "v5a": 157.97
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SMBC.ci",
@@ -879,18 +879,18 @@
     "croissance_rn": 50.32,
     "bnpa": 1677.31
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SIBC": {
    "symbole": "SIBC",
    "perf": {
-    "v1s": 1.08,
-    "v1m": -14.72,
-    "ytd": 30.43,
-    "v1an": 30.43,
-    "v3a": 183.02,
-    "v5a": 282.65
+    "v1s": -0.53,
+    "v1m": -15.34,
+    "ytd": 29.57,
+    "v1an": 28.56,
+    "v3a": 181.13,
+    "v5a": 281.56
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SIBC.ci",
@@ -904,18 +904,18 @@
     "croissance_rn": 10.73,
     "bnpa": 556.23
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SDCC": {
    "symbole": "SDCC",
    "perf": {
-    "v1s": 0.24,
-    "v1m": -17.84,
-    "ytd": 77.07,
-    "v1an": 68.36,
-    "v3a": 118.74,
-    "v5a": 130.79
+    "v1s": 2.0,
+    "v1m": -15.04,
+    "ytd": 80.17,
+    "v1an": 71.31,
+    "v3a": 122.58,
+    "v5a": 140.23
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SDCC.ci",
@@ -929,18 +929,18 @@
     "croissance_rn": 30.96,
     "bnpa": 518.08
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SOGC": {
    "symbole": "SOGC",
    "perf": {
-    "v1s": 8.33,
+    "v1s": 9.01,
     "v1m": 1.96,
     "ytd": -1.27,
     "v1an": null,
     "v3a": 184.15,
-    "v5a": 56.31
+    "v5a": 56.0
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SOGC.ci",
@@ -954,18 +954,18 @@
     "croissance_rn": -4.71,
     "bnpa": 578.31
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SLBC": {
    "symbole": "SLBC",
    "perf": {
-    "v1s": 5.56,
-    "v1m": -2.86,
+    "v1s": -1.81,
+    "v1m": -5.0,
     "ytd": 31.49,
     "v1an": 35.23,
     "v3a": 330.84,
-    "v5a": 161.71
+    "v5a": 161.17
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SLBC.ci",
@@ -979,18 +979,18 @@
     "croissance_rn": 113.21,
     "bnpa": 2781.0
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SNTS": {
    "symbole": "SNTS",
    "perf": {
-    "v1s": 8.56,
-    "v1m": -0.13,
-    "ytd": 52.95,
-    "v1an": 56.64,
-    "v3a": 135.0,
-    "v5a": 188.45
+    "v1s": 1.01,
+    "v1m": -3.86,
+    "ytd": 52.76,
+    "v1an": 56.47,
+    "v3a": 134.71,
+    "v5a": 187.05
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SNTS.sn",
@@ -1004,18 +1004,18 @@
     "croissance_rn": 5.06,
     "bnpa": 413.59
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SCRC": {
    "symbole": "SCRC",
    "perf": {
-    "v1s": -3.9,
-    "v1m": -21.22,
-    "ytd": 27.83,
-    "v1an": 35.5,
-    "v3a": 173.74,
-    "v5a": 30.29
+    "v1s": -2.51,
+    "v1m": -14.73,
+    "ytd": 28.3,
+    "v1an": 36.0,
+    "v3a": 174.75,
+    "v5a": 34.65
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SCRC.ci",
@@ -1029,18 +1029,18 @@
     "croissance_rn": null,
     "bnpa": null
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "TTLC": {
    "symbole": "TTLC",
    "perf": {
-    "v1s": null,
-    "v1m": -4.61,
+    "v1s": -1.69,
+    "v1m": -4.29,
     "ytd": 24.2,
-    "v1an": 22.11,
+    "v1an": 21.59,
     "v3a": 63.84,
-    "v5a": 26.09
+    "v5a": 30.93
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_TTLC.ci",
@@ -1054,18 +1054,18 @@
     "croissance_rn": -3.06,
     "bnpa": 144.33
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "TTLS": {
    "symbole": "TTLS",
    "perf": {
-    "v1s": 0.14,
-    "v1m": -5.41,
+    "v1s": -1.41,
+    "v1m": -4.11,
     "ytd": 40.0,
     "v1an": 36.72,
     "v3a": 45.53,
-    "v5a": 75.44
+    "v5a": 75.0
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_TTLS.sn",
@@ -1079,16 +1079,16 @@
     "croissance_rn": -13.31,
     "bnpa": 188.69
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "PRSC": {
    "symbole": "PRSC",
    "perf": {
     "v1s": 2.7,
-    "v1m": 4.97,
+    "v1m": 5.12,
     "ytd": -1.94,
-    "v1an": -0.26,
+    "v1an": null,
     "v3a": 123.53,
     "v5a": 8.57
    },
@@ -1104,7 +1104,7 @@
     "croissance_rn": 0.86,
     "bnpa": 231.19
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "UNLC": {
@@ -1129,18 +1129,18 @@
     "croissance_rn": null,
     "bnpa": 69.73
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "UNXC": {
    "symbole": "UNXC",
    "perf": {
-    "v1s": 5.26,
-    "v1m": -10.89,
-    "ytd": 28.57,
-    "v1an": 28.57,
-    "v3a": 200.0,
-    "v5a": -11.55
+    "v1s": -1.37,
+    "v1m": -9.52,
+    "ytd": 28.93,
+    "v1an": 25.35,
+    "v3a": 200.83,
+    "v5a": -11.08
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_UNXC.ci",
@@ -1154,18 +1154,18 @@
     "croissance_rn": null,
     "bnpa": null
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   },
   "SHEC": {
    "symbole": "SHEC",
    "perf": {
-    "v1s": 12.5,
-    "v1m": -7.95,
-    "ytd": 40.14,
-    "v1an": 30.65,
-    "v3a": 148.47,
-    "v5a": 143.98
+    "v1s": 7.03,
+    "v1m": -6.6,
+    "ytd": 37.02,
+    "v1an": 26.92,
+    "v3a": 142.94,
+    "v5a": 137.13
    },
    "sources": [
     "https://www.sikafinance.com/marches/cotation_SHEC.ci",
@@ -1179,7 +1179,7 @@
     "croissance_rn": 12.59,
     "bnpa": 95.68
    },
-   "perf_releve": "2026-12-09",
+   "perf_releve": "2026-12-10",
    "chiffres_releve": "2026-12-04"
   }
  }
