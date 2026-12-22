@@ -6,50 +6,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 13.86,
-  "dy": 7.829999999999999,
+  "peg": 15.08,
+  "dy": 7.200000000000001,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "distribution non couverte (payout 165 %) : le rendement de 7.8 % ne qualifie pas un profil de revenu",
+  "motif": "distribution non couverte (payout 165 %) : le rendement de 7.2 % ne qualifie pas un profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 21.11,
-    "mediane_secteur": 16.07,
+    "titre": 22.96,
+    "mediane_secteur": 15.81,
     "n_secteur": 5,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 7.83,
-    "mediane_secteur": 5.07,
+    "titre": 7.2,
+    "mediane_secteur": 5.03,
     "n_secteur": 5,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 1.52,
     "mediane_secteur": 2.1,
     "n_secteur": 5,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 1.65,
     "mediane_secteur": 0.88,
     "n_secteur": 5,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 26.28,
     "mediane_secteur": 24.13,
     "n_secteur": 5,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -57,8 +57,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2023,
   "taux_reference": 0.0707,
-  "prime_rendement": 0.0076,
-  "dy_recurrent": 7.83,
+  "prime_rendement": 0.0013,
+  "dy_recurrent": 7.2,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -86,8 +86,8 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -12.15 % en base contre -11.08 % chez l'agregateur (ecart 1.1 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 51,
-  "croissance_pctl": 33,
+  "decote_pctl": 50,
+  "croissance_pctl": 31,
   "reference_axes": "marche (n=37)",
   "g": 1.5,
   "source_croissance": "RN_VERIFIE(4ex)",
@@ -96,12 +96,12 @@
    "SERIE_COMPLETEE_N1",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 21.11,
-  "per_analyse": 21.11,
+  "per": 22.96,
+  "per_analyse": 22.96,
   "per_source": "BOC",
-  "payout": 1.6529129999999999,
+  "payout": 1.6531200000000001,
   "roe": 26.3,
-  "pegy": 2.26,
+  "pegy": 2.63,
   "gate": "ELIGIBLE",
   "secteur": "CONSOMMATION_DISCRETIONNAIRE",
   "n_secteur": 5,
@@ -144,50 +144,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.93,
+  "peg": 0.92,
   "dy": null,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 15.8 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.93 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 15.8 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.92 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 14.69,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 14.62,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
     "titre": null,
-    "mediane_secteur": 5.01,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 15.84,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.65,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 25.9,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -213,21 +213,21 @@
   "roe_source": "ETATS_FINANCIERS",
   "source_capitaux_propres": null,
   "arbitrage": null,
-  "decote_pctl": 20,
+  "decote_pctl": 25,
   "croissance_pctl": 71,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 15.8,
   "source_croissance": "RN_VERIFIE(4ex)",
   "drapeaux": [],
-  "per": 14.69,
-  "per_analyse": 14.69,
+  "per": 14.62,
+  "per_analyse": 14.62,
   "per_source": "BOC",
   "payout": 0.65,
   "roe": 25.9,
-  "pegy": 0.93,
+  "pegy": 0.92,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": null,
   "contradiction_notation": false,
@@ -258,49 +258,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 3.46,
+  "dy": 3.64,
   "confiance": "FAIBLE",
   "profil": "AUCUN_PROFIL",
   "motif": "croissance non calculable (historique trop court ou series absentes) : l'axe croissance manque, ce n'est pas un diagnostic mais une lacune",
   "comparaisons": {
    "per": {
-    "titre": 11.72,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 11.15,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 3.46,
-    "mediane_secteur": 5.01,
+    "titre": 3.64,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": null,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.41,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 26.82,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -308,8 +308,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0361,
-  "dy_recurrent": 3.46,
+  "prime_rendement": -0.0343,
+  "dy_recurrent": 3.64,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -333,23 +333,23 @@
    "drapeau": "ECART_AGREGATEUR",
    "detail": "glissement +24.71 % en base (ligne certifiee) contre -20.30 % chez l'agregateur : ecart de 45.0 pt non explique, la ligne certifiee est conservee mais le perimetre (consolide, part du groupe) reste a verifier"
   },
-  "decote_pctl": 48,
+  "decote_pctl": 52,
   "croissance_pctl": null,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": null,
   "source_croissance": "AUCUNE",
   "drapeaux": [
    "ECART_AGREGATEUR"
   ],
-  "per": 11.72,
-  "per_analyse": 11.72,
+  "per": 11.15,
+  "per_analyse": 11.15,
   "per_source": "BOC",
-  "payout": 0.405512,
+  "payout": 0.40586000000000005,
   "roe": 26.8,
   "pegy": null,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": null,
   "contradiction_notation": false,
@@ -366,50 +366,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.32,
-  "dy": 3.8599999999999994,
+  "peg": 0.3,
+  "dy": 4.11,
   "confiance": "HAUTE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 43.4 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P36)",
+  "motif": "croissance de 43.4 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P40)",
   "comparaisons": {
    "per": {
-    "titre": 13.69,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 12.85,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 3.86,
-    "mediane_secteur": 5.01,
+    "titre": 4.11,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 43.38,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.53,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 30.29,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -417,8 +417,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0321,
-  "dy_recurrent": 3.86,
+  "prime_rendement": -0.0296,
+  "dy_recurrent": 4.11,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -436,7 +436,7 @@
   "chiffre_affaires": 79563.0,
   "marge_nette": 45.9,
   "croissance_ca": 16.9,
-  "reference_31_decembre": 19444,
+  "reference_31_decembre": 19445,
   "roe_source": "ETATS_FINANCIERS",
   "source_capitaux_propres": null,
   "arbitrage": {
@@ -444,9 +444,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +39.25 % en base contre +39.25 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 36,
+  "decote_pctl": 40,
   "croissance_pctl": 93,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 43.4,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
@@ -454,15 +454,15 @@
    "RATTRAPAGE",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 13.69,
-  "per_analyse": 13.69,
+  "per": 12.85,
+  "per_analyse": 12.85,
   "per_source": "BOC",
-  "payout": 0.528434,
+  "payout": 0.528135,
   "roe": 30.3,
-  "pegy": 0.29,
+  "pegy": 0.27,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": null,
   "contradiction_notation": false,
@@ -487,13 +487,13 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 7.980000000000001,
+  "dy": 8.6,
   "confiance": "HAUTE",
   "profil": "RETOURNEMENT",
   "motif": "pertes ou sortie de pertes avec catalyseur documente — hors perimetre du profilage",
   "comparaisons": null,
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -503,7 +503,7 @@
   "taux_reference": 0.0707,
   "prime_rendement": null,
   "dy_recurrent": null,
-  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 150.00 FCFA verse le 2023-07-24, soit 3.4 ans avant le cours (dividende implicite du BOC : 150.02) : il ne decrit plus une distribution en cours",
+  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 150.00 FCFA verse le 2023-07-24, soit 3.4 ans avant le cours (dividende implicite du BOC : 150.07) : il ne decrit plus une distribution en cours",
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
   "secondaire": null,
@@ -516,7 +516,7 @@
    "FENETRE_ELARGIE : fenetre etendue au-dela de 4 exercices car elle demarrait sur un pic — la tendance de fond remplace l'effet de base",
    "SERIE_COMPLETEE_N1 : serie completee par le comparatif N-1 d'un document certifie",
    "CROISSANCE_CORROBOREE : le glissement du dernier exercice concorde avec une source exterieure independante : la transcription des comptes est corroboree",
-   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 150.00 FCFA verse le 2023-07-24, soit 3.4 ans avant le cours (dividende implicite du BOC : 150.02) : il ne decrit plus une distribution en cours",
+   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 150.00 FCFA verse le 2023-07-24, soit 3.4 ans avant le cours (dividende implicite du BOC : 150.07) : il ne decrit plus une distribution en cours",
    "payout > 100 % — distribution non couverte ou decalage de donnees",
    "croissance du resultat net TOTAL, non ajustee des operations sur capital"
   ],
@@ -542,10 +542,10 @@
    "CROISSANCE_CORROBOREE",
    "DISTRIBUTION_NON_RECURRENTE"
   ],
-  "per": 557.98,
-  "per_analyse": 557.98,
+  "per": 517.91,
+  "per_analyse": 517.91,
   "per_source": "BOC",
-  "payout": 44.526804000000006,
+  "payout": 44.540259999999996,
   "roe": 0.1,
   "pegy": null,
   "gate": "ELIGIBLE",
@@ -584,50 +584,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 5.09,
-  "dy": 6.92,
+  "peg": 4.82,
+  "dy": 7.31,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "distribution non couverte (payout 118 %) : le rendement de 6.9 % ne qualifie pas un profil de revenu",
+  "motif": "distribution non couverte (payout 118 %) : le rendement de 7.3 % ne qualifie pas un profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 17.05,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 16.14,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 6.92,
-    "mediane_secteur": 5.01,
+    "titre": 7.31,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 3.35,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 1.18,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 17.11,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -635,8 +635,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0015,
-  "dy_recurrent": 6.92,
+  "prime_rendement": 0.0024,
+  "dy_recurrent": 7.31,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -665,9 +665,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -2.29 % en base contre +2.34 % chez l'agregateur (ecart 4.6 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 56,
+  "decote_pctl": 60,
   "croissance_pctl": 36,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 3.3,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
@@ -676,15 +676,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 17.05,
-  "per_analyse": 17.05,
+  "per": 16.14,
+  "per_analyse": 16.14,
   "per_source": "BOC",
-  "payout": 1.17986,
+  "payout": 1.179834,
   "roe": 17.1,
-  "pegy": 1.66,
+  "pegy": 1.51,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -712,49 +712,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 5.1,
+  "dy": 5.26,
   "confiance": "HAUTE",
   "profil": "AUCUN_PROFIL",
-  "motif": "distribution non couverte (payout 104 %) : le rendement de 5.1 % ne qualifie pas un profil de revenu",
+  "motif": "distribution non couverte (payout 104 %) : le rendement de 5.3 % ne qualifie pas un profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 17.79,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 17.26,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.1,
-    "mediane_secteur": 5.01,
+    "titre": 5.26,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -8.92,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 1.04,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 34.29,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -762,8 +762,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0197,
-  "dy_recurrent": 5.1,
+  "prime_rendement": -0.0181,
+  "dy_recurrent": 5.26,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -791,9 +791,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -14.13 % en base contre -14.13 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 30,
+  "decote_pctl": 29,
   "croissance_pctl": 14,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": -8.9,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
@@ -801,15 +801,15 @@
    "SERIE_COMPLETEE_N1",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 17.79,
-  "per_analyse": 17.79,
+  "per": 17.26,
+  "per_analyse": 17.26,
   "per_source": "BOC",
   "payout": 1.037,
   "roe": 34.3,
   "pegy": null,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -836,59 +836,59 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.62,
-  "dy": 5.12,
+  "peg": 0.6,
+  "dy": 5.36,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 21.0 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.50 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 21.0 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.48 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 13.1,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 12.52,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.12,
-    "mediane_secteur": 5.01,
+    "titre": 5.36,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 20.98,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.76,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 27.92,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": 0.0092,
   "periode_intermediaire": "T1 2026",
-  "per_ttm": 13.1,
+  "per_ttm": 12.52,
   "ttm_detail": "T1 2026 : resultat glissant 35638 M contre 35540 M pour l'exercice 2025 (+0.3 %). Reference verifiee — saut du BPA implicite x1.1091 contre rapport RN 2025/2024 x1.1091, ecart 0.00 %.",
   "ttm_motif": null,
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0195,
-  "dy_recurrent": 5.12,
+  "prime_rendement": -0.0171,
+  "dy_recurrent": 5.36,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -913,24 +913,24 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +10.91 % en base contre +10.91 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 61,
+  "decote_pctl": 62,
   "croissance_pctl": 86,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 21.0,
   "source_croissance": "RN_VERIFIE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE",
    "CONTREDIT_PAR_INTERMEDIAIRE"
   ],
-  "per": 13.14,
-  "per_analyse": 13.1,
+  "per": 12.55,
+  "per_analyse": 12.52,
   "per_source": "GLISSANT",
   "payout": 0.76,
   "roe": 27.9,
-  "pegy": 0.5,
+  "pegy": 0.48,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -970,50 +970,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.31,
-  "dy": 5.45,
+  "peg": 0.3,
+  "dy": 5.76,
   "confiance": "FAIBLE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 44.3 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P51)",
+  "motif": "croissance de 44.3 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P62)",
   "comparaisons": {
    "per": {
-    "titre": 13.87,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 13.13,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.45,
-    "mediane_secteur": 5.01,
+    "titre": 5.76,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
-    "titre": 44.27,
+    "titre": 44.26,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.76,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 22.24,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1021,8 +1021,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0162,
-  "dy_recurrent": 5.45,
+  "prime_rendement": -0.0131,
+  "dy_recurrent": 5.76,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -1049,9 +1049,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +21.46 % en base contre +21.46 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 51,
+  "decote_pctl": 62,
   "croissance_pctl": 100,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 44.3,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
@@ -1059,15 +1059,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 13.87,
-  "per_analyse": 13.87,
+  "per": 13.13,
+  "per_analyse": 13.13,
   "per_source": "BOC",
-  "payout": 0.755915,
+  "payout": 0.7562880000000001,
   "roe": 22.2,
-  "pegy": 0.28,
+  "pegy": 0.26,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -1095,13 +1095,13 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 4.67,
+  "dy": 4.92,
   "confiance": "FAIBLE",
   "profil": "RETOURNEMENT",
   "motif": "pertes ou sortie de pertes avec catalyseur documente — hors perimetre du profilage",
   "comparaisons": null,
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1109,15 +1109,14 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.024,
-  "dy_recurrent": 4.67,
+  "prime_rendement": -0.0215,
+  "dy_recurrent": 4.92,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
   "secondaire": null,
   "grade": "B",
   "notes": [
-   "profil SENSIBLE a la convention brut/net du rendement : avec un rendement brut, le seuil du profil RENDEMENT serait franchi. Chantier de verification ouvert — aucune correction appliquee.",
    "Benefices ecrases, payout facial tres superieur au resultat (distribution sur reserves). Le facteur dominant est le risque souverain nigerien, non la gestion de la filiale. Catalyseur eventuel (normalisation politique) ni datable ni verifiable : le dossier ne repond pas aux criteres d'un pari analysable."
   ],
   "reserves": [
@@ -1148,15 +1147,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 227.68,
-  "per_analyse": 227.68,
+  "per": 215.99,
+  "per_analyse": 215.99,
   "per_source": "BOC",
-  "payout": 10.632656,
+  "payout": 10.626708,
   "roe": 1.1,
   "pegy": null,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": "Bulletins officiels de la cote 2025-2026 ; contexte souverain Niger",
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -1177,56 +1176,56 @@
   "avis_recents": []
  },
  "BOAS": {
-  "dominant": "VALUE",
-  "mixte": true,
+  "dominant": "RENDEMENT",
+  "mixte": false,
   "VALUE": null,
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 5.63,
+  "dy": 5.75,
   "confiance": "FAIBLE",
-  "profil": "VALUE",
-  "motif": "decote marquee (rang P69 sur l'axe decote) sur des benefices etablis, croissance de -2.1 %/an — l'histoire est la revalorisation, pas l'expansion",
+  "profil": "RENDEMENT",
+  "motif": "rendement de 5.8 % avec une distribution couverte (payout 74 %) et une croissance quasi nulle (-2.1 %/an) : profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 13.13,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 12.86,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.63,
-    "mediane_secteur": 5.01,
+    "titre": 5.75,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -2.13,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.74,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 22.69,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1234,12 +1233,12 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0144,
-  "dy_recurrent": 5.63,
+  "prime_rendement": -0.0132,
+  "dy_recurrent": 5.75,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
-  "secondaire": "RENDEMENT",
+  "secondaire": null,
   "grade": "C",
   "notes": [],
   "reserves": [
@@ -1260,9 +1259,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +9.62 % en base contre +9.61 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 69,
+  "decote_pctl": 60,
   "croissance_pctl": 21,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": -2.1,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
@@ -1270,15 +1269,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 13.13,
-  "per_analyse": 13.13,
+  "per": 12.86,
+  "per_analyse": 12.86,
   "per_source": "BOC",
-  "payout": 0.739219,
+  "payout": 0.73945,
   "roe": 22.7,
-  "pegy": 3.75,
+  "pegy": 3.55,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -1305,50 +1304,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.47,
-  "dy": 6.08,
+  "peg": 0.44,
+  "dy": 6.4399999999999995,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 21.9 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.37 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 21.9 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.34 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 10.28,
-    "mediane_secteur": 23.75,
-    "n_secteur": 2,
-    "mediane_marche": 13.69,
+    "titre": 9.71,
+    "mediane_secteur": 9.71,
+    "n_secteur": 1,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 6.08,
-    "mediane_secteur": 3.51,
-    "n_secteur": 2,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "titre": 6.44,
+    "mediane_secteur": 6.44,
+    "n_secteur": 1,
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 21.86,
-    "mediane_secteur": -1.49,
-    "n_secteur": 2,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_secteur": 21.86,
+    "n_secteur": 1,
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.53,
-    "mediane_secteur": 0.44,
-    "n_secteur": 2,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_secteur": 0.53,
+    "n_secteur": 1,
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 15.4,
     "mediane_secteur": 15.4,
     "n_secteur": 1,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1356,8 +1355,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0099,
-  "dy_recurrent": 6.08,
+  "prime_rendement": -0.0063,
+  "dy_recurrent": 6.44,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -1380,7 +1379,7 @@
    "drapeau": "ECART_AGREGATEUR",
    "detail": "glissement +4.68 % en base (ligne certifiee) contre +39.16 % chez l'agregateur : ecart de 34.5 pt non explique, la ligne certifiee est conservee mais le perimetre (consolide, part du groupe) reste a verifier"
   },
-  "decote_pctl": 80,
+  "decote_pctl": 86,
   "croissance_pctl": 86,
   "reference_axes": "marche (n=37)",
   "g": 21.9,
@@ -1388,15 +1387,15 @@
   "drapeaux": [
    "ECART_AGREGATEUR"
   ],
-  "per": 10.28,
-  "per_analyse": 10.28,
+  "per": 9.71,
+  "per_analyse": 9.71,
   "per_source": "BOC",
   "payout": 0.527,
   "roe": 15.4,
-  "pegy": 0.37,
+  "pegy": 0.34,
   "gate": "ELIGIBLE",
   "secteur": "INDUSTRIELS",
-  "n_secteur": 2,
+  "n_secteur": 1,
   "source_fait": null,
   "notation": {
    "agence": "GCR",
@@ -1430,50 +1429,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 2.8,
-  "dy": 3.1,
+  "peg": 2.66,
+  "dy": 3.27,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 5.1 %/an sous la fenetre GARP (8 %), sans decote (rang de decote P21) ni rendement distinctifs",
+  "motif": "croissance de 5.1 %/an sous la fenetre GARP (8 %), sans decote (rang de decote P23) ni rendement distinctifs",
   "comparaisons": {
    "per": {
-    "titre": 14.17,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 13.44,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 3.1,
-    "mediane_secteur": 5.01,
+    "titre": 3.27,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 5.06,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.44,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 19.81,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1481,8 +1480,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0397,
-  "dy_recurrent": 3.1,
+  "prime_rendement": -0.038,
+  "dy_recurrent": 3.27,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -1510,9 +1509,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +36.44 % en base contre +36.63 % chez l'agregateur (ecart 0.2 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 21,
+  "decote_pctl": 23,
   "croissance_pctl": 43,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 5.1,
   "source_croissance": "RN_PROBABLE(3ex)",
   "drapeaux": [
@@ -1521,15 +1520,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 14.17,
-  "per_analyse": 14.17,
+  "per": 13.44,
+  "per_analyse": 13.44,
   "per_source": "BOC",
   "payout": 0.44,
   "roe": 19.8,
-  "pegy": 1.74,
+  "pegy": 1.61,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -1570,49 +1569,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 4.44,
+  "dy": 4.66,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "distribution non couverte (payout 120 %) : le rendement de 4.4 % ne qualifie pas un profil de revenu",
+  "motif": "distribution non couverte (payout 119 %) : le rendement de 4.7 % ne qualifie pas un profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 26.94,
-    "mediane_secteur": 16.07,
+    "titre": 25.64,
+    "mediane_secteur": 15.81,
     "n_secteur": 5,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.44,
-    "mediane_secteur": 5.07,
+    "titre": 4.66,
+    "mediane_secteur": 5.03,
     "n_secteur": 5,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -5.34,
     "mediane_secteur": 2.1,
     "n_secteur": 5,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
-    "titre": 1.2,
+    "titre": 1.19,
     "mediane_secteur": 0.88,
     "n_secteur": 5,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 24.13,
     "mediane_secteur": 24.13,
     "n_secteur": 5,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1620,8 +1619,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0263,
-  "dy_recurrent": 4.44,
+  "prime_rendement": -0.0241,
+  "dy_recurrent": 4.66,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -1653,8 +1652,8 @@
    "drapeau": "FONDAMENTAL_EN_RETARD",
    "detail": "exercice 2025 disponible chez l'agregateur (resultat net 8 416) alors que la base s'arrete a 2024 : le profil porte sur des comptes perimes, saisir l'exercice manquant dans donnees/base/etats_financiers.csv"
   },
-  "decote_pctl": 18,
-  "croissance_pctl": 22,
+  "decote_pctl": 20,
+  "croissance_pctl": 20,
   "reference_axes": "marche (n=37)",
   "g": -5.3,
   "source_croissance": "RN_PROBABLE(3ex)",
@@ -1664,10 +1663,10 @@
    "SERIE_COMPLETEE_N1",
    "FONDAMENTAL_EN_RETARD"
   ],
-  "per": 26.94,
-  "per_analyse": 26.94,
+  "per": 25.64,
+  "per_analyse": 25.64,
   "per_source": "BOC",
-  "payout": 1.196136,
+  "payout": 1.194824,
   "roe": 24.1,
   "pegy": null,
   "gate": "ELIGIBLE",
@@ -1699,50 +1698,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 1.9,
-  "dy": 4.58,
+  "peg": 1.69,
+  "dy": 5.15,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 10.1 %/an dans la fenetre soutenable (8-30 %), payee PEGY 1.31 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 10.1 %/an dans la fenetre soutenable (8-30 %), payee PEGY 1.12 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 19.2,
-    "mediane_secteur": 17.52,
+    "titre": 17.06,
+    "mediane_secteur": 17.1,
     "n_secteur": 2,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.58,
-    "mediane_secteur": 4.52,
+    "titre": 5.15,
+    "mediane_secteur": 4.64,
     "n_secteur": 2,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 10.09,
     "mediane_secteur": 3.74,
     "n_secteur": 2,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 1.0,
     "mediane_secteur": 0.85,
     "n_secteur": 2,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 26.36,
     "mediane_secteur": 20.85,
     "n_secteur": 2,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1750,16 +1749,14 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0249,
-  "dy_recurrent": 4.58,
+  "prime_rendement": -0.0192,
+  "dy_recurrent": 5.15,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
   "secondaire": null,
   "grade": "B",
-  "notes": [
-   "profil SENSIBLE a la convention brut/net du rendement : avec un rendement brut, le seuil du profil RENDEMENT serait franchi. Chantier de verification ouvert — aucune correction appliquee."
-  ],
+  "notes": [],
   "reserves": [
    "CROISSANCE_CORROBOREE : le glissement du dernier exercice concorde avec une source exterieure independante : la transcription des comptes est corroboree",
    "croissance du resultat net TOTAL, non ajustee des operations sur capital"
@@ -1775,20 +1772,20 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +29.70 % en base contre +29.96 % chez l'agregateur (ecart 0.3 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 28,
-  "croissance_pctl": 56,
+  "decote_pctl": 37,
+  "croissance_pctl": 54,
   "reference_axes": "marche (n=37)",
   "g": 10.1,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 19.2,
-  "per_analyse": 19.2,
+  "per": 17.06,
+  "per_analyse": 17.06,
   "per_source": "BOC",
   "payout": 1.0,
   "roe": 26.4,
-  "pegy": 1.31,
+  "pegy": 1.12,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_PUBLICS",
   "n_secteur": 2,
@@ -1831,50 +1828,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.97,
-  "dy": 5.58,
+  "peg": 0.96,
+  "dy": 5.66,
   "confiance": "MOYENNE",
   "profil": "GARP",
-  "motif": "croissance de 12.5 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.67 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 12.5 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.66 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 12.14,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 11.97,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.58,
-    "mediane_secteur": 5.01,
+    "titre": 5.66,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 12.49,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.68,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 29.04,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -1882,8 +1879,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0149,
-  "dy_recurrent": 5.58,
+  "prime_rendement": -0.0141,
+  "dy_recurrent": 5.66,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -1907,9 +1904,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +10.45 % en base contre +10.45 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 72,
+  "decote_pctl": 69,
   "croissance_pctl": 57,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 12.5,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
@@ -1917,15 +1914,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 12.14,
-  "per_analyse": 12.14,
+  "per": 11.97,
+  "per_analyse": 11.97,
   "per_source": "BOC",
-  "payout": 0.677412,
+  "payout": 0.677502,
   "roe": 29.0,
-  "pegy": 0.67,
+  "pegy": 0.66,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -1965,50 +1962,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": true,
-  "peg": 0.18,
-  "dy": 1.8399999999999999,
+  "peg": 0.17,
+  "dy": 1.87,
   "confiance": "FAIBLE",
   "profil": "GARP",
-  "motif": "croissance de 14.6 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.16 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 14.8 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.15 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 2.62,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 2.56,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 1.84,
-    "mediane_secteur": 5.01,
+    "titre": 1.87,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
-    "titre": 14.64,
+    "titre": 14.75,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.05,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 21.62,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2016,8 +2013,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0523,
-  "dy_recurrent": 1.84,
+  "prime_rendement": -0.052,
+  "dy_recurrent": 1.87,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2044,21 +2041,21 @@
   },
   "decote_pctl": 54,
   "croissance_pctl": 64,
-  "reference_axes": "secteur (n=15)",
-  "g": 14.6,
+  "reference_axes": "secteur (n=16)",
+  "g": 14.8,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 2.62,
-  "per_analyse": 2.62,
+  "per": 2.56,
+  "per_analyse": 2.56,
   "per_source": "BOC",
-  "payout": 0.048208,
+  "payout": 0.047872000000000005,
   "roe": 21.6,
-  "pegy": 0.16,
+  "pegy": 0.15,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": null,
   "contradiction_notation": false,
@@ -2076,13 +2073,13 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 109.28,
+  "dy": 117.45000000000002,
   "confiance": "HAUTE",
   "profil": "MUTATION",
   "motif": "la nature economique de la societe a change : l'historique n'est plus predictif",
   "comparaisons": null,
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2131,15 +2128,15 @@
    "CROISSANCE_CORROBOREE",
    "DISTRIBUTION_NON_RECURRENTE"
   ],
-  "per": 47.82,
-  "per_analyse": 47.82,
+  "per": 44.49,
+  "per_analyse": 44.49,
   "per_source": "BOC",
-  "payout": 52.257696,
+  "payout": 52.253505000000004,
   "roe": 3.0,
-  "pegy": 0.99,
+  "pegy": 0.79,
   "gate": "ELIGIBLE",
   "secteur": "INDUSTRIELS",
-  "n_secteur": 2,
+  "n_secteur": 1,
   "source_fait": "Avis BRVM n°230/BRVM/DG du 16/09/2025 (paiement dividendes exercice 2024 ET dividendes exceptionnels) ; etats financiers 2024 et 2025",
   "notation": {
    "agence": "WARA",
@@ -2178,51 +2175,51 @@
   "VALUE": null,
   "GROWTH": null,
   "GARP": null,
-  "alerte_peg": false,
-  "peg": 0.27,
-  "dy": 4.42,
+  "alerte_peg": true,
+  "peg": 0.25,
+  "dy": 4.68,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 60.0 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P30)",
+  "motif": "croissance de 60.0 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P36)",
   "comparaisons": {
    "per": {
-    "titre": 16.07,
-    "mediane_secteur": 16.07,
+    "titre": 15.17,
+    "mediane_secteur": 15.81,
     "n_secteur": 5,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.42,
-    "mediane_secteur": 5.07,
+    "titre": 4.68,
+    "mediane_secteur": 5.03,
     "n_secteur": 5,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 60.0,
     "mediane_secteur": 2.1,
     "n_secteur": 5,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.71,
     "mediane_secteur": 0.88,
     "n_secteur": 5,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 21.05,
     "mediane_secteur": 24.13,
     "n_secteur": 5,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2230,8 +2227,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0265,
-  "dy_recurrent": 4.42,
+  "prime_rendement": -0.0239,
+  "dy_recurrent": 4.68,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2241,7 +2238,8 @@
    "dernier exercice en net recul : la croissance moyenne masque un retournement en cours — profil a reexaminer a la prochaine publication",
    "croissance calculee sur une serie A TROUS : des exercices manquent entre les bornes, le taux affiche relie deux points sans les annees intermediaires",
    "croissance non exploitable (rattrapage extreme ou base ecrasee)",
-   "profil SENSIBLE a la convention brut/net du rendement : avec un rendement brut, le seuil du profil RENDEMENT serait franchi. Chantier de verification ouvert — aucune correction appliquee."
+   "profil SENSIBLE a la convention brut/net du rendement : avec un rendement brut, le seuil du profil RENDEMENT serait franchi. Chantier de verification ouvert — aucune correction appliquee.",
+   "PEGY < 0.25 : protocole de revue obligatoire (donnee erronee ? risque non capture ?)"
   ],
   "reserves": [
    "PIC_YOY : rupture d'echelle annuelle : serie tronquee au pic",
@@ -2267,7 +2265,7 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -35.56 % en base contre -35.59 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 30,
+  "decote_pctl": 36,
   "croissance_pctl": 100,
   "reference_axes": "marche (n=37)",
   "g": 60.0,
@@ -2284,12 +2282,12 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 16.07,
-  "per_analyse": 16.07,
+  "per": 15.17,
+  "per_analyse": 15.17,
   "per_source": "BOC",
-  "payout": 0.710294,
+  "payout": 0.7099559999999999,
   "roe": 21.1,
-  "pegy": 0.25,
+  "pegy": 0.23,
   "gate": "ELIGIBLE",
   "secteur": "CONSOMMATION_DISCRETIONNAIRE",
   "n_secteur": 5,
@@ -2326,50 +2324,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.53,
-  "dy": 8.86,
+  "peg": 0.56,
+  "dy": 8.28,
   "confiance": "FAIBLE",
   "profil": "GARP",
-  "motif": "croissance de 18.9 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.36 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 18.9 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.39 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 9.93,
-    "mediane_secteur": 16.07,
+    "titre": 10.62,
+    "mediane_secteur": 15.81,
     "n_secteur": 5,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 8.86,
-    "mediane_secteur": 5.07,
+    "titre": 8.28,
+    "mediane_secteur": 5.03,
     "n_secteur": 5,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 18.87,
     "mediane_secteur": 2.1,
     "n_secteur": 5,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.88,
     "mediane_secteur": 0.88,
     "n_secteur": 5,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 54.79,
     "mediane_secteur": 24.13,
     "n_secteur": 5,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2377,8 +2375,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": null,
   "taux_reference": 0.0707,
-  "prime_rendement": 0.0179,
-  "dy_recurrent": 8.86,
+  "prime_rendement": 0.0121,
+  "dy_recurrent": 8.28,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2403,8 +2401,8 @@
    "drapeau": "FONDAMENTAL_EN_RETARD",
    "detail": "exercice 2025 disponible chez l'agregateur (resultat net 2 037) alors que la base s'arrete a 2024 : le profil porte sur des comptes perimes, saisir l'exercice manquant dans donnees/base/etats_financiers.csv"
   },
-  "decote_pctl": 93,
-  "croissance_pctl": 78,
+  "decote_pctl": 86,
+  "croissance_pctl": 77,
   "reference_axes": "marche (n=37)",
   "g": 18.9,
   "source_croissance": "BPA_IMPLICITE",
@@ -2412,12 +2410,12 @@
    "FONDAMENTAL_EN_RETARD",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 9.93,
-  "per_analyse": 9.93,
+  "per": 10.62,
+  "per_analyse": 10.62,
   "per_source": "BOC",
-  "payout": 0.879798,
+  "payout": 0.8793359999999999,
   "roe": 54.8,
-  "pegy": 0.36,
+  "pegy": 0.39,
   "gate": "ELIGIBLE",
   "secteur": "CONSOMMATION_DISCRETIONNAIRE",
   "n_secteur": 5,
@@ -2447,50 +2445,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 1.27,
-  "dy": 4.07,
+  "peg": 1.23,
+  "dy": 4.2,
   "confiance": "HAUTE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 7.9 %/an sous la fenetre GARP (8 %) — a 0.1 point de la fenetre, a revoir a la prochaine publication, sans decote (rang de decote P62) ni rendement distinctifs",
+  "motif": "croissance de 7.9 %/an sous la fenetre GARP (8 %) — a 0.1 point de la fenetre, a revoir a la prochaine publication, sans decote (rang de decote P63) ni rendement distinctifs",
   "comparaisons": {
    "per": {
-    "titre": 10.09,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 9.78,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.07,
-    "mediane_secteur": 5.01,
+    "titre": 4.2,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 7.93,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.41,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 17.45,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2498,8 +2496,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.03,
-  "dy_recurrent": 4.07,
+  "prime_rendement": -0.0287,
+  "dy_recurrent": 4.2,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2521,23 +2519,23 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +6.82 % en base contre +6.82 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 62,
+  "decote_pctl": 63,
   "croissance_pctl": 50,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 7.9,
   "source_croissance": "RN_VERIFIE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 10.09,
-  "per_analyse": 10.09,
+  "per": 9.78,
+  "per_analyse": 9.78,
   "per_source": "BOC",
-  "payout": 0.410663,
+  "payout": 0.41076,
   "roe": 17.5,
-  "pegy": 0.84,
+  "pegy": 0.81,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "GCR",
@@ -2577,50 +2575,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 4.13,
-  "dy": 3.08,
+  "peg": 3.92,
+  "dy": 3.2400000000000007,
   "confiance": "HAUTE",
   "profil": "AUCUN_PROFIL",
   "motif": "croissance de 3.5 %/an sous la fenetre GARP (8 %), sans decote (rang de decote P24) ni rendement distinctifs",
   "comparaisons": {
    "per": {
-    "titre": 14.38,
-    "mediane_secteur": 11.77,
+    "titre": 13.65,
+    "mediane_secteur": 11.57,
     "n_secteur": 6,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 3.08,
-    "mediane_secteur": 5.81,
+    "titre": 3.24,
+    "mediane_secteur": 5.79,
     "n_secteur": 6,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 3.49,
     "mediane_secteur": 8.92,
     "n_secteur": 6,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.5,
     "mediane_secteur": 0.63,
     "n_secteur": 6,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 62.98,
     "mediane_secteur": 20.86,
     "n_secteur": 6,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2628,8 +2626,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0399,
-  "dy_recurrent": 3.08,
+  "prime_rendement": -0.0383,
+  "dy_recurrent": 3.24,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2653,7 +2651,7 @@
    "detail": "glissement +1.53 % en base contre +1.53 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
   "decote_pctl": 24,
-  "croissance_pctl": 44,
+  "croissance_pctl": 43,
   "reference_axes": "marche (n=37)",
   "g": 3.5,
   "source_croissance": "RN_VERIFIE(4ex)",
@@ -2661,12 +2659,12 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 14.38,
-  "per_analyse": 14.38,
+  "per": 13.65,
+  "per_analyse": 13.65,
   "per_source": "BOC",
   "payout": 0.503,
   "roe": 63.0,
-  "pegy": 2.19,
+  "pegy": 2.03,
   "gate": "ELIGIBLE",
   "secteur": "CONSOMMATION_DE_BASE",
   "n_secteur": 6,
@@ -2710,49 +2708,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 5.02,
+  "dy": 5.39,
   "confiance": "FAIBLE",
   "profil": "VIGILANCE_CONTRACTION",
   "motif": "benefices en contraction de -13.4 %/an sans decote suffisante pour la compenser",
   "comparaisons": {
    "per": {
-    "titre": 13.56,
-    "mediane_secteur": 13.56,
+    "titre": 12.62,
+    "mediane_secteur": 12.62,
     "n_secteur": 3,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.02,
-    "mediane_secteur": 4.46,
+    "titre": 5.39,
+    "mediane_secteur": 4.36,
     "n_secteur": 3,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -13.42,
     "mediane_secteur": 4.08,
     "n_secteur": 3,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.68,
     "mediane_secteur": 0.63,
     "n_secteur": 3,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 27.61,
     "mediane_secteur": 27.61,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2760,8 +2758,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0205,
-  "dy_recurrent": 5.02,
+  "prime_rendement": -0.0168,
+  "dy_recurrent": 5.39,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2784,18 +2782,18 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -26.01 % en base contre -26.01 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 55,
-  "croissance_pctl": 6,
+  "decote_pctl": 62,
+  "croissance_pctl": 3,
   "reference_axes": "marche (n=37)",
   "g": -13.4,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 13.56,
-  "per_analyse": 13.56,
+  "per": 12.62,
+  "per_analyse": 12.62,
   "per_source": "BOC",
-  "payout": 0.680712,
+  "payout": 0.6802179999999999,
   "roe": 27.6,
   "pegy": null,
   "gate": "ELIGIBLE",
@@ -2840,50 +2838,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 4.22,
-  "dy": 3.6699999999999995,
+  "peg": 4.34,
+  "dy": 3.5699999999999994,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 4.1 %/an sous la fenetre GARP (8 %), sans decote (rang de decote P18) ni rendement distinctifs",
+  "motif": "croissance de 4.1 %/an sous la fenetre GARP (8 %), sans decote (rang de decote P14) ni rendement distinctifs",
   "comparaisons": {
    "per": {
-    "titre": 17.23,
-    "mediane_secteur": 13.56,
+    "titre": 17.69,
+    "mediane_secteur": 12.62,
     "n_secteur": 3,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 3.67,
-    "mediane_secteur": 4.46,
+    "titre": 3.57,
+    "mediane_secteur": 4.36,
     "n_secteur": 3,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 4.08,
     "mediane_secteur": 4.08,
     "n_secteur": 3,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.63,
     "mediane_secteur": 0.63,
     "n_secteur": 3,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 27.23,
     "mediane_secteur": 27.61,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -2891,8 +2889,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.034,
-  "dy_recurrent": 3.67,
+  "prime_rendement": -0.035,
+  "dy_recurrent": 3.57,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -2915,8 +2913,8 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +6.07 % en base contre +6.07 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 18,
-  "croissance_pctl": 47,
+  "decote_pctl": 14,
+  "croissance_pctl": 46,
   "reference_axes": "marche (n=37)",
   "g": 4.1,
   "source_croissance": "RN_PROBABLE(3ex)",
@@ -2924,12 +2922,12 @@
    "SERIE_COMPLETEE_N1",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 17.23,
-  "per_analyse": 17.23,
+  "per": 17.69,
+  "per_analyse": 17.69,
   "per_source": "BOC",
-  "payout": 0.6323409999999999,
+  "payout": 0.631533,
   "roe": 27.2,
-  "pegy": 2.22,
+  "pegy": 2.31,
   "gate": "ELIGIBLE",
   "secteur": "TELECOMMUNICATIONS",
   "n_secteur": 3,
@@ -2972,50 +2970,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 2.93,
-  "dy": 2.16,
+  "peg": 2.78,
+  "dy": 2.27,
   "confiance": "HAUTE",
   "profil": "VALUE",
-  "motif": "decote marquee (rang P93 sur l'axe decote) sur des benefices etablis, croissance de 3.0 %/an — l'histoire est la revalorisation, pas l'expansion",
+  "motif": "decote marquee (rang P94 sur l'axe decote) sur des benefices etablis, croissance de 3.0 %/an — l'histoire est la revalorisation, pas l'expansion",
   "comparaisons": {
    "per": {
-    "titre": 8.85,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 8.4,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 2.16,
-    "mediane_secteur": 5.01,
+    "titre": 2.27,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 3.02,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.0,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 19.15,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3025,7 +3023,7 @@
   "taux_reference": 0.0707,
   "prime_rendement": null,
   "dy_recurrent": null,
-  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 56.73 FCFA verse le 2019-07-01, soit 7.4 ans avant le cours (dividende implicite du BOC : 59.62) : il ne decrit plus une distribution en cours",
+  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 56.73 FCFA verse le 2019-07-01, soit 7.5 ans avant le cours (dividende implicite du BOC : 59.47) : il ne decrit plus une distribution en cours",
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
   "secondaire": null,
@@ -3033,7 +3031,7 @@
   "notes": [],
   "reserves": [
    "croissance issue du BPA implicite (source BOC circulaire, validation croisee faite sur NSBC uniquement)",
-   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 56.73 FCFA verse le 2019-07-01, soit 7.4 ans avant le cours (dividende implicite du BOC : 59.62) : il ne decrit plus une distribution en cours",
+   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 56.73 FCFA verse le 2019-07-01, soit 7.5 ans avant le cours (dividende implicite du BOC : 59.47) : il ne decrit plus une distribution en cours",
    "croissance du resultat net TOTAL, non ajustee des operations sur capital"
   ],
   "chiffre_affaires": 186609.0,
@@ -3043,23 +3041,23 @@
   "roe_source": "ETATS_FINANCIERS",
   "source_capitaux_propres": null,
   "arbitrage": null,
-  "decote_pctl": 93,
+  "decote_pctl": 94,
   "croissance_pctl": 29,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 3.0,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
    "DISTRIBUTION_NON_RECURRENTE"
   ],
-  "per": 8.85,
-  "per_analyse": 8.85,
+  "per": 8.4,
+  "per_analyse": 8.4,
   "per_source": "BOC",
   "payout": 0.0,
   "roe": 19.2,
-  "pegy": 1.71,
+  "pegy": 1.59,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -3087,49 +3085,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 5.81,
+  "dy": 5.88,
   "confiance": "MOYENNE",
   "profil": "VIGILANCE_CONTRACTION",
   "motif": "benefices en contraction de -10.5 %/an sans decote suffisante pour la compenser",
   "comparaisons": {
    "per": {
-    "titre": 7.57,
-    "mediane_secteur": 11.77,
+    "titre": 7.48,
+    "mediane_secteur": 11.57,
     "n_secteur": 6,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.81,
-    "mediane_secteur": 5.81,
+    "titre": 5.88,
+    "mediane_secteur": 5.79,
     "n_secteur": 6,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -10.48,
     "mediane_secteur": 8.92,
     "n_secteur": 6,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.44,
     "mediane_secteur": 0.63,
     "n_secteur": 6,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 11.74,
     "mediane_secteur": 20.86,
     "n_secteur": 6,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3137,8 +3135,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0126,
-  "dy_recurrent": 5.81,
+  "prime_rendement": -0.0119,
+  "dy_recurrent": 5.88,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -3160,18 +3158,18 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -2.23 % en base contre -2.23 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 86,
-  "croissance_pctl": 11,
+  "decote_pctl": 88,
+  "croissance_pctl": 9,
   "reference_axes": "marche (n=37)",
   "g": -10.5,
   "source_croissance": "RN_PROBABLE(3ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 7.57,
-  "per_analyse": 7.57,
+  "per": 7.48,
+  "per_analyse": 7.48,
   "per_source": "BOC",
-  "payout": 0.439817,
+  "payout": 0.439824,
   "roe": 11.7,
   "pegy": null,
   "gate": "ELIGIBLE",
@@ -3216,50 +3214,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 7.46,
-  "dy": 5.07,
+  "peg": 7.51,
+  "dy": 5.03,
   "confiance": "HAUTE",
   "profil": "RENDEMENT",
-  "motif": "rendement de 5.1 % avec une distribution couverte (payout 80 %) et une croissance quasi nulle (2.1 %/an) : profil de revenu",
+  "motif": "rendement de 5.0 % avec une distribution couverte (payout 80 %) et une croissance quasi nulle (2.1 %/an) : profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 15.7,
-    "mediane_secteur": 16.07,
+    "titre": 15.81,
+    "mediane_secteur": 15.81,
     "n_secteur": 5,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.07,
-    "mediane_secteur": 5.07,
+    "titre": 5.03,
+    "mediane_secteur": 5.03,
     "n_secteur": 5,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 2.1,
     "mediane_secteur": 2.1,
     "n_secteur": 5,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.8,
     "mediane_secteur": 0.88,
     "n_secteur": 5,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 20.8,
     "mediane_secteur": 24.13,
     "n_secteur": 5,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3267,8 +3265,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.02,
-  "dy_recurrent": 5.07,
+  "prime_rendement": -0.0204,
+  "dy_recurrent": 5.03,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -3291,8 +3289,8 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +0.99 % en base contre +0.86 % chez l'agregateur (ecart 0.1 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 47,
-  "croissance_pctl": 36,
+  "decote_pctl": 38,
+  "croissance_pctl": 34,
   "reference_axes": "marche (n=37)",
   "g": 2.1,
   "source_croissance": "RN_VERIFIE(8ex)",
@@ -3300,12 +3298,12 @@
    "FENETRE_ELARGIE",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 15.7,
-  "per_analyse": 15.7,
+  "per": 15.81,
+  "per_analyse": 15.81,
   "per_source": "BOC",
-  "payout": 0.79599,
+  "payout": 0.7952430000000001,
   "roe": 20.8,
-  "pegy": 2.19,
+  "pegy": 2.22,
   "gate": "ELIGIBLE",
   "secteur": "CONSOMMATION_DISCRETIONNAIRE",
   "n_secteur": 5,
@@ -3338,7 +3336,7 @@
   ]
  },
  "SAFC": {
-  "dominant": "NON_ANALYSABLE",
+  "dominant": "AUCUN_PROFIL",
   "mixte": false,
   "VALUE": null,
   "GROWTH": null,
@@ -3347,11 +3345,47 @@
   "peg": null,
   "dy": null,
   "confiance": "MOYENNE",
-  "profil": "NON_ANALYSABLE",
-  "motif": "donnees insuffisantes pour etablir un profil (PER absent ou benefices residuels)",
-  "comparaisons": null,
+  "profil": "AUCUN_PROFIL",
+  "motif": "croissance non calculable (historique trop court ou series absentes) : l'axe croissance manque, ce n'est pas un diagnostic mais une lacune",
+  "comparaisons": {
+   "per": {
+    "titre": 43.18,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
+    "n_marche": 37
+   },
+   "dy": {
+    "titre": null,
+    "mediane_secteur": 5.3,
+    "n_secteur": 14,
+    "mediane_marche": 5.15,
+    "n_marche": 35
+   },
+   "g": {
+    "titre": null,
+    "mediane_secteur": 10.21,
+    "n_secteur": 14,
+    "mediane_marche": 7.93,
+    "n_marche": 35
+   },
+   "payout": {
+    "titre": null,
+    "mediane_secteur": 0.65,
+    "n_secteur": 15,
+    "mediane_marche": 0.69,
+    "n_marche": 36
+   },
+   "roe": {
+    "titre": 11.85,
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
+   }
+  },
   "payout_source": null,
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3366,9 +3400,7 @@
   "part_operationnelle": null,
   "secondaire": null,
   "grade": "C",
-  "notes": [
-   "PER absent ou > 50 : benefices nuls ou residuels"
-  ],
+  "notes": [],
   "reserves": [
    "aucune source de croissance exploitable",
    "payout non disponible — soutenabilite du dividende non verifiee",
@@ -3381,21 +3413,21 @@
   "roe_source": "ETATS_FINANCIERS",
   "source_capitaux_propres": null,
   "arbitrage": null,
-  "decote_pctl": null,
+  "decote_pctl": 6,
   "croissance_pctl": null,
-  "reference_axes": "hors axes",
+  "reference_axes": "secteur (n=16)",
   "g": null,
   "source_croissance": "AUCUNE",
   "drapeaux": [],
-  "per": 52.58,
-  "per_analyse": 52.58,
+  "per": 43.18,
+  "per_analyse": 43.18,
   "per_source": "BOC",
   "payout": null,
   "roe": 11.8,
   "pegy": null,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -3430,7 +3462,7 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": 1.15,
-  "dy": 2.98,
+  "dy": 3.12,
   "confiance": "MOYENNE",
   "profil": "RETOURNEMENT",
   "motif": "pertes ou sortie de pertes avec catalyseur documente — hors perimetre du profilage",
@@ -3446,7 +3478,7 @@
   "taux_reference": 0.0707,
   "prime_rendement": null,
   "dy_recurrent": null,
-  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 40.50 FCFA verse le 2021-08-20, soit 4.7 ans avant le cours (dividende implicite du BOC : 40.53) : il ne decrit plus une distribution en cours",
+  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 40.50 FCFA verse le 2021-08-20, soit 4.7 ans avant le cours (dividende implicite du BOC : 40.56) : il ne decrit plus une distribution en cours",
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
   "secondaire": null,
@@ -3458,7 +3490,7 @@
   "reserves": [
    "HORS PERIMETRE du profilage — releve de l'outil de pari (a construire)",
    "croissance issue du BPA implicite (source BOC circulaire, validation croisee faite sur NSBC uniquement)",
-   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 40.50 FCFA verse le 2021-08-20, soit 4.7 ans avant le cours (dividende implicite du BOC : 40.53) : il ne decrit plus une distribution en cours",
+   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 40.50 FCFA verse le 2021-08-20, soit 4.7 ans avant le cours (dividende implicite du BOC : 40.56) : il ne decrit plus une distribution en cours",
    "croissance du resultat net TOTAL, non ajustee des operations sur capital"
   ],
   "chiffre_affaires": 80569.0,
@@ -3479,9 +3511,9 @@
   "per": 15.09,
   "per_analyse": 15.09,
   "per_source": "BOC",
-  "payout": 0.44968199999999997,
+  "payout": 0.470808,
   "roe": 46.1,
-  "pegy": 0.94,
+  "pegy": 0.93,
   "gate": "EXCLU",
   "secteur": "CONSOMMATION_DE_BASE",
   "n_secteur": 6,
@@ -3544,49 +3576,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 4.46,
+  "dy": 4.13,
   "confiance": "MOYENNE",
   "profil": "AUCUN_PROFIL",
-  "motif": "ni decote (rang P35), ni croissance dans le tercile superieur (P25), ni rendement superieur : coeur de cote correctement paye",
+  "motif": "ni decote (rang P23), ni croissance dans le tercile superieur (P23), ni rendement superieur : coeur de cote correctement paye",
   "comparaisons": {
    "per": {
-    "titre": 15.85,
-    "mediane_secteur": 17.52,
+    "titre": 17.14,
+    "mediane_secteur": 17.1,
     "n_secteur": 2,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.46,
-    "mediane_secteur": 4.52,
+    "titre": 4.13,
+    "mediane_secteur": 4.64,
     "n_secteur": 2,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -2.61,
     "mediane_secteur": 3.74,
     "n_secteur": 2,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.71,
     "mediane_secteur": 0.85,
     "n_secteur": 2,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 15.35,
     "mediane_secteur": 20.85,
     "n_secteur": 2,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3594,8 +3626,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0261,
-  "dy_recurrent": 4.46,
+  "prime_rendement": -0.0294,
+  "dy_recurrent": 4.13,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -3603,8 +3635,7 @@
   "grade": "B",
   "notes": [
    "croissance calculee sur une serie A TROUS : des exercices manquent entre les bornes, le taux affiche relie deux points sans les annees intermediaires",
-   "croissance non exploitable (rattrapage extreme ou base ecrasee)",
-   "profil SENSIBLE a la convention brut/net du rendement : avec un rendement brut, le seuil du profil RENDEMENT serait franchi. Chantier de verification ouvert — aucune correction appliquee."
+   "croissance non exploitable (rattrapage extreme ou base ecrasee)"
   ],
   "reserves": [
    "ARBITRAGE : glissement +17.78 % en base (ligne certifiee) contre +30.96 % chez l'agregateur : ecart de 13.2 pt non explique, la ligne certifiee est conservee mais le perimetre (consolide, part du groupe) reste a verifier",
@@ -3624,8 +3655,8 @@
    "drapeau": "ECART_AGREGATEUR",
    "detail": "glissement +17.78 % en base (ligne certifiee) contre +30.96 % chez l'agregateur : ecart de 13.2 pt non explique, la ligne certifiee est conservee mais le perimetre (consolide, part du groupe) reste a verifier"
   },
-  "decote_pctl": 35,
-  "croissance_pctl": 25,
+  "decote_pctl": 23,
+  "croissance_pctl": 23,
   "reference_axes": "marche (n=37)",
   "g": -2.6,
   "source_croissance": "RN_PROBABLE(4ex)",
@@ -3634,12 +3665,12 @@
    "SERIE_COMPLETEE_N1",
    "ECART_AGREGATEUR"
   ],
-  "per": 15.85,
-  "per_analyse": 15.85,
+  "per": 17.14,
+  "per_analyse": 17.14,
   "per_source": "BOC",
-  "payout": 0.70691,
+  "payout": 0.707882,
   "roe": 15.3,
-  "pegy": 8.58,
+  "pegy": 11.3,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_PUBLICS",
   "n_secteur": 2,
@@ -3683,13 +3714,13 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 3.7900000000000005,
+  "dy": 4.31,
   "confiance": "HAUTE",
   "profil": "NON_ANALYSABLE",
   "motif": "comptes solides (croissance de -57.2 %/an sur exercices certifies) mais PER non encore publie par la BRVM : le titre sera profilable des que sa valorisation sera etablie",
   "comparaisons": null,
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3697,15 +3728,16 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0328,
-  "dy_recurrent": 3.79,
+  "prime_rendement": -0.0276,
+  "dy_recurrent": 4.31,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": -2.89,
   "secondaire": null,
   "grade": "C",
   "notes": [
-   "PER absent ou > 50 : benefices nuls ou residuels"
+   "PER absent ou > 50 : benefices nuls ou residuels",
+   "profil SENSIBLE a la convention brut/net du rendement : avec un rendement brut, le seuil du profil RENDEMENT serait franchi. Chantier de verification ouvert — aucune correction appliquee."
   ],
   "reserves": [
    "INFLEXION_RECENTE : le dernier exercice recule de plus de 10 % : la croissance moyenne affichee masque un retournement en cours",
@@ -3734,15 +3766,15 @@
    "CROISSANCE_CORROBOREE",
    "RESULTAT_NON_OPERATIONNEL"
   ],
-  "per": 168.17,
-  "per_analyse": 168.17,
+  "per": 148.06,
+  "per_analyse": 148.06,
   "per_source": "BOC",
   "payout": 0.6935,
   "roe": 1.1,
   "pegy": null,
   "gate": "ELIGIBLE",
   "secteur": "INDUSTRIELS",
-  "n_secteur": 2,
+  "n_secteur": 1,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -3788,7 +3820,7 @@
   ]
  },
  "SEMC": {
-  "dominant": "VIGILANCE_CONTRACTION",
+  "dominant": "NON_ANALYSABLE",
   "mixte": false,
   "VALUE": null,
   "GROWTH": null,
@@ -3797,47 +3829,11 @@
   "peg": null,
   "dy": 0.9399999999999998,
   "confiance": "FAIBLE",
-  "profil": "VIGILANCE_CONTRACTION",
-  "motif": "benefices en contraction de -24.8 %/an sans decote suffisante pour la compenser",
-  "comparaisons": {
-   "per": {
-    "titre": 37.21,
-    "mediane_secteur": 23.75,
-    "n_secteur": 2,
-    "mediane_marche": 13.69,
-    "n_marche": 37
-   },
-   "dy": {
-    "titre": 0.94,
-    "mediane_secteur": 3.51,
-    "n_secteur": 2,
-    "mediane_marche": 4.89,
-    "n_marche": 36
-   },
-   "g": {
-    "titre": -24.83,
-    "mediane_secteur": -1.49,
-    "n_secteur": 2,
-    "mediane_marche": 6.49,
-    "n_marche": 36
-   },
-   "payout": {
-    "titre": 0.35,
-    "mediane_secteur": 0.44,
-    "n_secteur": 2,
-    "mediane_marche": 0.68,
-    "n_marche": 37
-   },
-   "roe": {
-    "titre": null,
-    "mediane_secteur": 15.4,
-    "n_secteur": 1,
-    "mediane_marche": 24.13,
-    "n_marche": 35
-   }
-  },
+  "profil": "NON_ANALYSABLE",
+  "motif": "donnees insuffisantes pour etablir un profil (PER absent ou benefices residuels)",
+  "comparaisons": null,
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-04",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -3847,18 +3843,20 @@
   "taux_reference": 0.0707,
   "prime_rendement": null,
   "dy_recurrent": null,
-  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 14.00 FCFA verse le 2021-12-28, soit 4.9 ans avant le cours (dividende implicite du BOC : 14.05) : il ne decrit plus une distribution en cours",
+  "distribution_non_recurrente": "le rendement du BOC repose sur un dividende de 14.00 FCFA verse le 2021-12-28, soit 5.0 ans avant le cours (dividende implicite du BOC : 14.05) : il ne decrit plus une distribution en cours",
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
   "secondaire": null,
   "grade": "C",
   "notes": [
+   "PER absent ou > 50 : benefices nuls ou residuels",
    "COTATION SUSPENDUE depuis le 2026-09-17 — le titre ne peut etre ni achete ni vendu. Le profil ci-dessous reste une lecture des comptes, pas une opportunite accessible. Motif : SONOCO METAL PACKAGING SIEM CI (Ex-EVIOSYS PACKAGING SIEM CI) : Suspension de la cotation"
   ],
   "reserves": [
    "croissance issue du BPA implicite (source BOC circulaire, validation croisee faite sur NSBC uniquement)",
    "AUCUN_RN_EN_BASE : aucun resultat net transcrit : la croissance repose integralement sur le BPA implicite, invérifiable en l'etat",
-   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 14.00 FCFA verse le 2021-12-28, soit 4.9 ans avant le cours (dividende implicite du BOC : 14.05) : il ne decrit plus une distribution en cours",
+   "DISTRIBUTION_NON_RECURRENTE : le rendement du BOC repose sur un dividende de 14.00 FCFA verse le 2021-12-28, soit 5.0 ans avant le cours (dividende implicite du BOC : 14.05) : il ne decrit plus une distribution en cours",
+   "payout > 100 % — distribution non couverte ou decalage de donnees",
    "croissance du resultat net TOTAL, non ajustee des operations sur capital"
   ],
   "chiffre_affaires": null,
@@ -3868,24 +3866,24 @@
   "roe_source": null,
   "source_capitaux_propres": null,
   "arbitrage": null,
-  "decote_pctl": 3,
-  "croissance_pctl": 3,
-  "reference_axes": "marche (n=37)",
-  "g": -24.8,
+  "decote_pctl": null,
+  "croissance_pctl": null,
+  "reference_axes": "hors axes",
+  "g": -73.4,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
    "AUCUN_RN_EN_BASE",
    "DISTRIBUTION_NON_RECURRENTE"
   ],
-  "per": 37.21,
-  "per_analyse": 37.21,
+  "per": 837.31,
+  "per_analyse": 837.31,
   "per_source": "BOC",
-  "payout": 0.349774,
+  "payout": 7.870713999999999,
   "roe": null,
   "pegy": null,
   "gate": "EXCLU",
   "secteur": "INDUSTRIELS",
-  "n_secteur": 2,
+  "n_secteur": 1,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -3933,49 +3931,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": 0.72,
-  "dy": 6.15,
+  "dy": 6.2,
   "confiance": "MOYENNE",
   "profil": "VALUE",
-  "motif": "decote marquee (rang P86 sur l'axe decote) sur des benefices etablis, croissance de 15.9 %/an — l'histoire est la revalorisation, pas l'expansion",
+  "motif": "decote marquee (rang P84 sur l'axe decote) sur des benefices etablis, croissance de 15.9 %/an — l'histoire est la revalorisation, pas l'expansion",
   "comparaisons": {
    "per": {
-    "titre": 11.47,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 11.39,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 6.15,
-    "mediane_secteur": 5.01,
+    "titre": 6.2,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 15.89,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.51,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 22.44,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": 0.1308,
   "periode_intermediaire": "T2 2026",
   "per_ttm": null,
@@ -3983,8 +3981,8 @@
   "ttm_motif": "les exercices 2024 et 2025 ne sont pas tous deux en base : le rapport des paliers n'a rien a confronter",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0092,
-  "dy_recurrent": 6.15,
+  "prime_rendement": -0.0087,
+  "dy_recurrent": 6.2,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -4004,7 +4002,7 @@
   "chiffre_affaires": 276048.0,
   "marge_nette": 36.72,
   "croissance_ca": 4.88,
-  "reference_31_decembre": 29896,
+  "reference_31_decembre": 29894,
   "roe_source": "AGREGATEUR",
   "source_capitaux_propres": "résultat net 2025 rapporté aux capitaux propres 2024 — https://www.brvm.org/sites/default/files/20250915_-_notation_financiere_-_societe_generale_ci.pdf",
   "arbitrage": {
@@ -4012,9 +4010,9 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -0.12 % en base contre +0.12 % chez l'agregateur (ecart 0.2 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 86,
+  "decote_pctl": 84,
   "croissance_pctl": 79,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": 15.9,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
@@ -4023,15 +4021,15 @@
    "CROISSANCE_CORROBOREE",
    "ROE_SOURCE_EXTERIEURE"
   ],
-  "per": 11.47,
-  "per_analyse": 11.47,
+  "per": 11.39,
+  "per_analyse": 11.39,
   "per_source": "BOC",
   "payout": 0.513,
   "roe": 22.4,
   "pegy": 0.52,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -4071,50 +4069,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 1.07,
-  "dy": 4.29,
+  "peg": 1.04,
+  "dy": 4.42,
   "confiance": "HAUTE",
   "profil": "GROWTH",
-  "motif": "croissance de 19.3 %/an dans le tercile superieur (P81), reguliere",
+  "motif": "croissance de 19.3 %/an dans le tercile superieur (P80), reguliere",
   "comparaisons": {
    "per": {
-    "titre": 20.75,
-    "mediane_secteur": 18.37,
+    "titre": 20.12,
+    "mediane_secteur": 17.42,
     "n_secteur": 4,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.29,
-    "mediane_secteur": 4.58,
+    "titre": 4.42,
+    "mediane_secteur": 4.78,
     "n_secteur": 4,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 19.32,
     "mediane_secteur": 6.33,
     "n_secteur": 4,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 1.01,
     "mediane_secteur": 0.93,
     "n_secteur": 4,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 22.2,
     "mediane_secteur": 25.1,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -4122,8 +4120,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0278,
-  "dy_recurrent": 4.29,
+  "prime_rendement": -0.0265,
+  "dy_recurrent": 4.42,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -4148,20 +4146,20 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +12.59 % en base contre +12.59 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 18,
-  "croissance_pctl": 81,
+  "decote_pctl": 22,
+  "croissance_pctl": 80,
   "reference_axes": "marche (n=37)",
   "g": 19.3,
   "source_croissance": "RN_VERIFIE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 20.75,
-  "per_analyse": 20.75,
+  "per": 20.12,
+  "per_analyse": 20.12,
   "per_source": "BOC",
   "payout": 1.0103,
   "roe": 22.2,
-  "pegy": 0.88,
+  "pegy": 0.85,
   "gate": "ELIGIBLE",
   "secteur": "ENERGIE",
   "n_secteur": 4,
@@ -4211,49 +4209,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 4.92,
+  "dy": 5.34,
   "confiance": "FAIBLE",
   "profil": "VIGILANCE_CONTRACTION",
   "motif": "benefices en contraction de -11.5 %/an sans decote suffisante pour la compenser",
   "comparaisons": {
    "per": {
-    "titre": 13.66,
-    "mediane_secteur": 13.13,
-    "n_secteur": 15,
-    "mediane_marche": 13.69,
+    "titre": 12.6,
+    "mediane_secteur": 12.72,
+    "n_secteur": 16,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.92,
-    "mediane_secteur": 5.01,
+    "titre": 5.34,
+    "mediane_secteur": 5.3,
     "n_secteur": 14,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -11.5,
     "mediane_secteur": 10.21,
     "n_secteur": 14,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.67,
     "mediane_secteur": 0.65,
     "n_secteur": 15,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 27.16,
-    "mediane_secteur": 22.69,
-    "n_secteur": 15,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_secteur": 22.57,
+    "n_secteur": 16,
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -4261,8 +4259,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0215,
-  "dy_recurrent": 4.92,
+  "prime_rendement": -0.0173,
+  "dy_recurrent": 5.34,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -4288,24 +4286,24 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +10.73 % en base contre +10.73 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 46,
+  "decote_pctl": 55,
   "croissance_pctl": 7,
-  "reference_axes": "secteur (n=15)",
+  "reference_axes": "secteur (n=16)",
   "g": -11.5,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [
    "CONTRADICTION_RN_BPA",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 13.66,
-  "per_analyse": 13.66,
+  "per": 12.6,
+  "per_analyse": 12.6,
   "per_source": "BOC",
-  "payout": 0.672072,
+  "payout": 0.6728399999999999,
   "roe": 27.2,
   "pegy": null,
   "gate": "ELIGIBLE",
   "secteur": "SERVICES_FINANCIERS",
-  "n_secteur": 15,
+  "n_secteur": 16,
   "source_fait": null,
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -4434,7 +4432,7 @@
   "motif": "la nature economique de la societe a change : l'historique n'est plus predictif",
   "comparaisons": null,
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -4480,15 +4478,15 @@
    "CROISSANCE_CORROBOREE",
    "DISTRIBUTION_NON_RECURRENTE"
   ],
-  "per": 75.51,
-  "per_analyse": 75.51,
+  "per": 68.2,
+  "per_analyse": 68.2,
   "per_source": "BOC",
-  "payout": 20.244231000000003,
+  "payout": 18.28442,
   "roe": 7.1,
-  "pegy": 23.85,
+  "pegy": 21.54,
   "gate": "ELIGIBLE",
   "secteur": "INDUSTRIELS",
-  "n_secteur": 2,
+  "n_secteur": 1,
   "source_fait": "Denomination BOC (ERIUM CI ex-AIR LIQUIDE CI) ; bulletins officiels de la cote 2025-2026",
   "notation": {
    "agence": "Bloomfield Investment Corporation",
@@ -4529,49 +4527,49 @@
   "GARP": null,
   "alerte_peg": true,
   "peg": 0.24,
-  "dy": 4.68,
+  "dy": 4.73,
   "confiance": "HAUTE",
   "profil": "AUCUN_PROFIL",
-  "motif": "croissance de 60.0 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P44)",
+  "motif": "croissance de 60.0 %/an issue d'un rattrapage depuis un creux : non extrapolable, et decote insuffisante par ailleurs (rang P41)",
   "comparaisons": {
    "per": {
-    "titre": 14.38,
-    "mediane_secteur": 11.77,
+    "titre": 14.24,
+    "mediane_secteur": 11.57,
     "n_secteur": 6,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.68,
-    "mediane_secteur": 5.81,
+    "titre": 4.73,
+    "mediane_secteur": 5.79,
     "n_secteur": 6,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 60.0,
     "mediane_secteur": 8.92,
     "n_secteur": 6,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.76,
     "mediane_secteur": 0.63,
     "n_secteur": 6,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 23.46,
     "mediane_secteur": 20.86,
     "n_secteur": 6,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -4579,8 +4577,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0239,
-  "dy_recurrent": 4.68,
+  "prime_rendement": -0.0234,
+  "dy_recurrent": 4.73,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -4601,7 +4599,7 @@
   "chiffre_affaires": 378123.0,
   "marge_nette": 12.11,
   "croissance_ca": 22.08,
-  "reference_31_decembre": 28900,
+  "reference_31_decembre": 28901,
   "roe_source": "ETATS_FINANCIERS",
   "source_capitaux_propres": null,
   "arbitrage": {
@@ -4609,7 +4607,7 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +113.21 % en base contre +113.21 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 44,
+  "decote_pctl": 41,
   "croissance_pctl": 100,
   "reference_axes": "marche (n=37)",
   "g": 60.0,
@@ -4620,8 +4618,8 @@
    "RATTRAPAGE",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 14.38,
-  "per_analyse": 14.38,
+  "per": 14.24,
+  "per_analyse": 14.24,
   "per_source": "BOC",
   "payout": 0.7648,
   "roe": 23.5,
@@ -4670,50 +4668,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.91,
-  "dy": 4.01,
+  "peg": 0.89,
+  "dy": 4.09,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 11.5 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.67 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 11.5 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.66 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 10.46,
-    "mediane_secteur": 18.37,
+    "titre": 10.26,
+    "mediane_secteur": 17.42,
     "n_secteur": 4,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.01,
-    "mediane_secteur": 4.58,
+    "titre": 4.09,
+    "mediane_secteur": 4.78,
     "n_secteur": 4,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 11.54,
     "mediane_secteur": 6.33,
     "n_secteur": 4,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.42,
     "mediane_secteur": 0.93,
     "n_secteur": 4,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 30.47,
     "mediane_secteur": 25.1,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -4721,8 +4719,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0306,
-  "dy_recurrent": 4.01,
+  "prime_rendement": -0.0298,
+  "dy_recurrent": 4.09,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -4745,19 +4743,19 @@
    "detail": "glissement +50.32 % en base contre +50.32 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
   "decote_pctl": 48,
-  "croissance_pctl": 58,
+  "croissance_pctl": 57,
   "reference_axes": "marche (n=37)",
   "g": 11.5,
   "source_croissance": "RN_VERIFIE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 10.46,
-  "per_analyse": 10.46,
+  "per": 10.26,
+  "per_analyse": 10.26,
   "per_source": "BOC",
-  "payout": 0.419446,
+  "payout": 0.419634,
   "roe": 30.5,
-  "pegy": 0.67,
+  "pegy": 0.66,
   "gate": "ELIGIBLE",
   "secteur": "ENERGIE",
   "n_secteur": 4,
@@ -4806,50 +4804,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.67,
-  "dy": 4.46,
+  "peg": 0.69,
+  "dy": 4.36,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 14.0 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.51 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 14.0 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.52 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 9.43,
-    "mediane_secteur": 13.56,
+    "titre": 9.65,
+    "mediane_secteur": 12.62,
     "n_secteur": 3,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.46,
-    "mediane_secteur": 4.46,
+    "titre": 4.36,
+    "mediane_secteur": 4.36,
     "n_secteur": 3,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 14.03,
     "mediane_secteur": 4.08,
     "n_secteur": 3,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.42,
     "mediane_secteur": 0.63,
     "n_secteur": 3,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 29.56,
     "mediane_secteur": 27.61,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -4857,8 +4855,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0261,
-  "dy_recurrent": 4.46,
+  "prime_rendement": -0.0271,
+  "dy_recurrent": 4.36,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -4883,20 +4881,20 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +5.06 % en base contre +5.06 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 64,
-  "croissance_pctl": 64,
+  "decote_pctl": 59,
+  "croissance_pctl": 63,
   "reference_axes": "marche (n=37)",
   "g": 14.0,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 9.43,
-  "per_analyse": 9.43,
+  "per": 9.65,
+  "per_analyse": 9.65,
   "per_source": "BOC",
-  "payout": 0.420578,
+  "payout": 0.42074,
   "roe": 29.6,
-  "pegy": 0.51,
+  "pegy": 0.52,
   "gate": "ELIGIBLE",
   "secteur": "TELECOMMUNICATIONS",
   "n_secteur": 3,
@@ -4952,49 +4950,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 6.43,
+  "dy": 6.64,
   "confiance": "HAUTE",
   "profil": "VALUE",
-  "motif": "decote marquee (rang P74 sur l'axe decote) sur des benefices etablis, croissance de -7.2 %/an — l'histoire est la revalorisation, pas l'expansion",
+  "motif": "decote marquee (rang P70 sur l'axe decote) sur des benefices etablis, croissance de -7.2 %/an — l'histoire est la revalorisation, pas l'expansion",
   "comparaisons": {
    "per": {
-    "titre": 13.48,
-    "mediane_secteur": 11.77,
+    "titre": 13.06,
+    "mediane_secteur": 11.57,
     "n_secteur": 6,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 6.43,
-    "mediane_secteur": 5.81,
+    "titre": 6.64,
+    "mediane_secteur": 5.79,
     "n_secteur": 6,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -7.24,
     "mediane_secteur": 8.92,
     "n_secteur": 6,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.87,
     "mediane_secteur": 0.63,
     "n_secteur": 6,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 18.26,
     "mediane_secteur": 20.86,
     "n_secteur": 6,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -5002,8 +5000,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0064,
-  "dy_recurrent": 6.43,
+  "prime_rendement": -0.0043,
+  "dy_recurrent": 6.64,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -5025,18 +5023,18 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -4.71 % en base contre -4.71 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 74,
-  "croissance_pctl": 19,
+  "decote_pctl": 70,
+  "croissance_pctl": 17,
   "reference_axes": "marche (n=37)",
   "g": -7.2,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 13.48,
-  "per_analyse": 13.48,
+  "per": 13.06,
+  "per_analyse": 13.06,
   "per_source": "BOC",
-  "payout": 0.866764,
+  "payout": 0.8671840000000001,
   "roe": 18.3,
   "pegy": null,
   "gate": "ELIGIBLE",
@@ -5071,50 +5069,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 0.53,
-  "dy": 5.82,
+  "peg": 0.54,
+  "dy": 5.7,
   "confiance": "HAUTE",
   "profil": "GARP",
-  "motif": "croissance de 14.4 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.38 — la croissance n'est pas encore dans le prix",
+  "motif": "croissance de 14.4 %/an dans la fenetre soutenable (8-30 %), payee PEGY 0.39 — la croissance n'est pas encore dans le prix",
   "comparaisons": {
    "per": {
-    "titre": 7.57,
-    "mediane_secteur": 11.77,
+    "titre": 7.73,
+    "mediane_secteur": 11.57,
     "n_secteur": 6,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.82,
-    "mediane_secteur": 5.81,
+    "titre": 5.7,
+    "mediane_secteur": 5.79,
     "n_secteur": 6,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 14.35,
     "mediane_secteur": 8.92,
     "n_secteur": 6,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.44,
     "mediane_secteur": 0.63,
     "n_secteur": 6,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 18.1,
     "mediane_secteur": 20.86,
     "n_secteur": 6,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -5122,12 +5120,12 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0125,
-  "dy_recurrent": 5.82,
+  "prime_rendement": -0.0137,
+  "dy_recurrent": 5.7,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": 1.53,
-  "secondaire": "GROWTH",
+  "secondaire": "VALUE",
   "grade": "B",
   "notes": [],
   "reserves": [
@@ -5147,8 +5145,8 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement +32.90 % en base contre +32.90 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 88,
-  "croissance_pctl": 67,
+  "decote_pctl": 83,
+  "croissance_pctl": 66,
   "reference_axes": "marche (n=37)",
   "g": 14.4,
   "source_croissance": "RN_VERIFIE(4ex)",
@@ -5157,12 +5155,12 @@
    "CYCLE_SERIE_RESTAUREE",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 7.57,
-  "per_analyse": 7.57,
+  "per": 7.73,
+  "per_analyse": 7.73,
   "per_source": "BOC",
-  "payout": 0.440574,
+  "payout": 0.44061000000000006,
   "roe": 18.1,
-  "pegy": 0.38,
+  "pegy": 0.39,
   "gate": "ELIGIBLE",
   "secteur": "CONSOMMATION_DE_BASE",
   "n_secteur": 6,
@@ -5212,7 +5210,7 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": 1.57,
-  "dy": 3.02,
+  "dy": 3.08,
   "confiance": "HAUTE",
   "profil": "RETOURNEMENT",
   "motif": "pertes ou sortie de pertes avec catalyseur documente — hors perimetre du profilage",
@@ -5226,8 +5224,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0405,
-  "dy_recurrent": 3.02,
+  "prime_rendement": -0.0399,
+  "dy_recurrent": 3.08,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -5257,12 +5255,12 @@
   "per": 14.11,
   "per_analyse": 14.11,
   "per_source": "BOC",
-  "payout": 0.426122,
+  "payout": 0.434588,
   "roe": -27.1,
-  "pegy": 1.18,
+  "pegy": 1.17,
   "gate": "EXCLU",
   "secteur": "INDUSTRIELS",
-  "n_secteur": 2,
+  "n_secteur": 1,
   "source_fait": "Resultats annuels provisoires 2025 ; Sikafinance 20/04/2026",
   "notation": null,
   "contradiction_notation": false,
@@ -5286,50 +5284,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": true,
-  "peg": 0.21,
-  "dy": 8.36,
+  "peg": 0.22,
+  "dy": 8.33,
   "confiance": "HAUTE",
   "profil": "VALUE",
   "motif": "decote marquee (rang P90 sur l'axe decote) sur des benefices etablis, croissance de 46.9 %/an — l'histoire est la revalorisation, pas l'expansion",
   "comparaisons": {
    "per": {
-    "titre": 10.05,
-    "mediane_secteur": 11.77,
+    "titre": 10.09,
+    "mediane_secteur": 11.57,
     "n_secteur": 6,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 8.36,
-    "mediane_secteur": 5.81,
+    "titre": 8.33,
+    "mediane_secteur": 5.79,
     "n_secteur": 6,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 46.9,
     "mediane_secteur": 8.92,
     "n_secteur": 6,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.8,
     "mediane_secteur": 0.63,
     "n_secteur": 6,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 79.89,
     "mediane_secteur": 20.86,
     "n_secteur": 6,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -5337,8 +5335,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": 0.0129,
-  "dy_recurrent": 8.36,
+  "prime_rendement": 0.0126,
+  "dy_recurrent": 8.33,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -5360,7 +5358,7 @@
   "chiffre_affaires": 268537.0,
   "marge_nette": 13.58,
   "croissance_ca": 25.3,
-  "reference_31_decembre": 19779,
+  "reference_31_decembre": 19780,
   "roe_source": "ETATS_FINANCIERS",
   "source_capitaux_propres": null,
   "arbitrage": {
@@ -5380,8 +5378,8 @@
    "RATTRAPAGE",
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 10.05,
-  "per_analyse": 10.05,
+  "per": 10.09,
+  "per_analyse": 10.09,
   "per_source": "BOC",
   "payout": 0.8,
   "roe": 79.9,
@@ -5441,49 +5439,49 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 4.86,
+  "dy": 5.29,
   "confiance": "HAUTE",
   "profil": "AUCUN_PROFIL",
-  "motif": "distribution non couverte (payout 110 %) : le rendement de 4.9 % ne qualifie pas un profil de revenu",
+  "motif": "distribution non couverte (payout 110 %) : le rendement de 5.3 % ne qualifie pas un profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 19.92,
-    "mediane_secteur": 18.37,
+    "titre": 18.29,
+    "mediane_secteur": 17.42,
     "n_secteur": 4,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 4.86,
-    "mediane_secteur": 4.58,
+    "titre": 5.29,
+    "mediane_secteur": 4.78,
     "n_secteur": 4,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": -9.55,
     "mediane_secteur": 6.33,
     "n_secteur": 4,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 1.1,
     "mediane_secteur": 0.93,
     "n_secteur": 4,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": 25.1,
     "mediane_secteur": 25.1,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "ETATS_FINANCIERS",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -5491,8 +5489,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2025,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0221,
-  "dy_recurrent": 4.86,
+  "prime_rendement": -0.0178,
+  "dy_recurrent": 5.29,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -5515,16 +5513,16 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -3.06 % en base contre -3.06 % chez l'agregateur (ecart 0.0 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 30,
-  "croissance_pctl": 14,
+  "decote_pctl": 35,
+  "croissance_pctl": 11,
   "reference_axes": "marche (n=37)",
   "g": -9.5,
   "source_croissance": "RN_VERIFIE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 19.92,
-  "per_analyse": 19.92,
+  "per": 18.29,
+  "per_analyse": 18.29,
   "per_source": "BOC",
   "payout": 1.1,
   "roe": 25.1,
@@ -5571,50 +5569,50 @@
   "GROWTH": null,
   "GARP": null,
   "alerte_peg": false,
-  "peg": 15.21,
-  "dy": 5.05,
+  "peg": 14.98,
+  "dy": 5.13,
   "confiance": "HAUTE",
   "profil": "RENDEMENT",
-  "motif": "rendement de 5.0 % avec une distribution couverte (payout 85 %) et une croissance quasi nulle (1.1 %/an) : profil de revenu",
+  "motif": "rendement de 5.1 % avec une distribution couverte (payout 85 %) et une croissance quasi nulle (1.1 %/an) : profil de revenu",
   "comparaisons": {
    "per": {
-    "titre": 16.82,
-    "mediane_secteur": 18.37,
+    "titre": 16.56,
+    "mediane_secteur": 17.42,
     "n_secteur": 4,
-    "mediane_marche": 13.69,
+    "mediane_marche": 13.06,
     "n_marche": 37
    },
    "dy": {
-    "titre": 5.05,
-    "mediane_secteur": 4.58,
+    "titre": 5.13,
+    "mediane_secteur": 4.78,
     "n_secteur": 4,
-    "mediane_marche": 4.89,
-    "n_marche": 36
+    "mediane_marche": 5.15,
+    "n_marche": 35
    },
    "g": {
     "titre": 1.11,
     "mediane_secteur": 6.33,
     "n_secteur": 4,
-    "mediane_marche": 6.49,
-    "n_marche": 36
+    "mediane_marche": 7.93,
+    "n_marche": 35
    },
    "payout": {
     "titre": 0.85,
     "mediane_secteur": 0.93,
     "n_secteur": 4,
-    "mediane_marche": 0.68,
-    "n_marche": 37
+    "mediane_marche": 0.69,
+    "n_marche": 36
    },
    "roe": {
     "titre": null,
     "mediane_secteur": 25.1,
     "n_secteur": 3,
-    "mediane_marche": 24.13,
-    "n_marche": 35
+    "mediane_marche": 23.79,
+    "n_marche": 36
    }
   },
   "payout_source": "IMPLICITE(rendement x PER)",
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -5622,8 +5620,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": null,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.0202,
-  "dy_recurrent": 5.05,
+  "prime_rendement": -0.0194,
+  "dy_recurrent": 5.13,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -5645,20 +5643,20 @@
    "drapeau": "CROISSANCE_CORROBOREE",
    "detail": "glissement -5.06 % en base contre -13.31 % chez l'agregateur (ecart 8.3 pt) : transcription corroboree par une source independante"
   },
-  "decote_pctl": 42,
-  "croissance_pctl": 31,
+  "decote_pctl": 37,
+  "croissance_pctl": 29,
   "reference_axes": "marche (n=37)",
   "g": 1.1,
   "source_croissance": "RN_PROBABLE(4ex)",
   "drapeaux": [
    "CROISSANCE_CORROBOREE"
   ],
-  "per": 16.82,
-  "per_analyse": 16.82,
+  "per": 16.56,
+  "per_analyse": 16.56,
   "per_source": "BOC",
-  "payout": 0.84941,
+  "payout": 0.849528,
   "roe": null,
-  "pegy": 2.73,
+  "pegy": 2.66,
   "gate": "ELIGIBLE",
   "secteur": "ENERGIE",
   "n_secteur": 4,
@@ -5708,7 +5706,7 @@
   "motif": "pertes ou sortie de pertes avec catalyseur documente — hors perimetre du profilage",
   "comparaisons": null,
   "payout_source": null,
-  "date_cours": "2026-12-11",
+  "date_cours": "2026-12-21",
   "tendance_intermediaire": null,
   "periode_intermediaire": null,
   "per_ttm": null,
@@ -5745,8 +5743,8 @@
   "g": -52.8,
   "source_croissance": "BPA_IMPLICITE",
   "drapeaux": [],
-  "per": 616.69,
-  "per_analyse": 616.69,
+  "per": 596.97,
+  "per_analyse": 596.97,
   "per_source": "BOC",
   "payout": null,
   "roe": -6.0,
@@ -5781,7 +5779,7 @@
   "GARP": null,
   "alerte_peg": false,
   "peg": null,
-  "dy": 3.37,
+  "dy": 3.5699999999999994,
   "confiance": "HAUTE",
   "profil": "RETOURNEMENT",
   "motif": "pertes ou sortie de pertes avec catalyseur documente — hors perimetre du profilage",
@@ -5795,8 +5793,8 @@
   "ttm_motif": "aucune publication intermediaire en base",
   "roe_exercice": 2024,
   "taux_reference": 0.0707,
-  "prime_rendement": -0.037,
-  "dy_recurrent": 3.37,
+  "prime_rendement": -0.035,
+  "dy_recurrent": 3.57,
   "distribution_non_recurrente": null,
   "table_cours": "cours_quotidien_boc",
   "part_operationnelle": null,
@@ -5826,7 +5824,7 @@
   "per": 11.11,
   "per_analyse": 11.11,
   "per_source": "BOC",
-  "payout": 0.374407,
+  "payout": 0.39662699999999995,
   "roe": -14.0,
   "pegy": null,
   "gate": "EXCLU",
